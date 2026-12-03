@@ -41,13 +41,13 @@ export function AiSetup() {
       body: (
         <ol className="steps">
           <li>
-            On claude.ai, create a <strong>Project</strong> called &ldquo;Zend marketing&rdquo;.
+            On claude.ai, create a <strong>Project</strong>{" "}called &ldquo;Zend marketing&rdquo;.
           </li>
           <li>
-            In the project&rsquo;s instructions, paste the <strong>assistant instructions</strong> (button above).
+            In the project&rsquo;s instructions, paste the <strong>assistant instructions</strong>{" "}(button above).
           </li>
           <li>
-            Add <strong>zend-handbook-for-ai.md</strong> to the project&rsquo;s knowledge.
+            Add <strong>zend-handbook-for-ai.md</strong>{" "}to the project&rsquo;s knowledge.
           </li>
           <li>Start every chat inside the project. Ask it to write or review copy; it checks claims as it goes.</li>
         </ol>
@@ -59,13 +59,13 @@ export function AiSetup() {
       body: (
         <ol className="steps">
           <li>
-            In Gemini, open <strong>Gems</strong> and make a new Gem called &ldquo;Zend marketing&rdquo;.
+            In Gemini, open <strong>Gems</strong>{" "}and make a new Gem called &ldquo;Zend marketing&rdquo;.
           </li>
           <li>
-            Paste the <strong>assistant instructions</strong> into the Gem&rsquo;s instructions.
+            Paste the <strong>assistant instructions</strong>{" "}into the Gem&rsquo;s instructions.
           </li>
           <li>
-            Add <strong>zend-handbook-for-ai.md</strong> as a knowledge file, then save.
+            Add <strong>zend-handbook-for-ai.md</strong>{" "}as a knowledge file, then save.
           </li>
           <li>Use the Gem for every Zend task. In NotebookLM, add the same file as a source.</li>
         </ol>
@@ -77,13 +77,13 @@ export function AiSetup() {
       body: (
         <ol className="steps">
           <li>
-            Create a <strong>Project</strong> (or a custom GPT) called &ldquo;Zend marketing&rdquo;.
+            Create a <strong>Project</strong>{" "}(or a custom GPT) called &ldquo;Zend marketing&rdquo;.
           </li>
           <li>
-            Paste the <strong>assistant instructions</strong> into its instructions.
+            Paste the <strong>assistant instructions</strong>{" "}into its instructions.
           </li>
           <li>
-            Upload <strong>zend-handbook-for-ai.md</strong> as a file.
+            Upload <strong>zend-handbook-for-ai.md</strong>{" "}as a file.
           </li>
           <li>Work inside that project.</li>
         </ol>

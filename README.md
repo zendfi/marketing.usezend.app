@@ -21,6 +21,26 @@ copy. So after editing the handbook: run `npm run sync` (or any build), commit `
 - Hex codes in backticks (`` `#FF4D1A` ``) become click-to-copy swatches.
 - The copy checker's rules are in `lib/words.ts`. Change them with `06-voice-and-language.md`.
 
+## Use with AI (Claude, Gemini, ChatGPT and others)
+
+The `/ai/` page walks the team through it. In short:
+
+- **Web apps (claude.ai, Gemini, ChatGPT):** download `/zend-handbook-for-ai.md` (instructions plus
+  every chapter) and add it to a Claude Project, Gemini Gem or ChatGPT project, then paste
+  `/assistant-instructions.md` into its instructions. Works behind the login, because people
+  upload the file themselves.
+- **Desktop and coding tools (Claude Desktop, Claude Code, Gemini CLI, Codex, Cursor, VS Code):**
+  connect the handbook server, `node marketing-site/mcp/server.mjs`. It speaks MCP over stdio,
+  has no dependencies and reads the handbook straight from the repo, so it's always current.
+  Tools: `search_handbook`, `read_chapter`, `list_chapters`, `check_copy` (the same rules as the
+  copy checker). It also offers every chapter as a resource, and `write_copy` / `review_copy` prompts.
+- **Plain text:** `/llms.txt`, `/llms-full.txt` and `/md/<chapter>.md`, plus a **Copy for AI**
+  button on every chapter. These are behind the site's login too.
+
+The assistant's rules are in `docs/marketing/assistant-instructions.md`; edit them there. The
+word rules for the checker and the server are in `lib/word-rules.json`. The AI files are written
+by `scripts/build-ai-files.mjs` before every build and aren't committed.
+
 ## Run it
 
 ```bash
