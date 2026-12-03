@@ -1,0 +1,114 @@
+# 10 · Tough questions
+
+Straight answers for comments, DMs, press and partner meetings. Each has a **public answer** in
+plain words. A few have a **spokesperson detail**: an exact answer for when a journalist,
+regulator or partner asks directly. Only named spokespeople give those, and only when asked. They
+are the one deliberate exception to the word rules, because dodging a direct question costs more
+trust than a technical word.
+
+If a question isn't here, don't improvise. Ask product, then add it.
+
+## About Zend
+
+**Is Zend a crypto app?**
+Public: No. You sign in with Google, send to a name and see your own currency. There's nothing to
+buy, trade or manage.
+Spokesperson detail: Behind the scenes, balances are held in US dollar digital money (USDC, issued
+by Circle) on the Sui network. That's what lets Zend work across borders and keep sending free.
+People never deal with any of it.
+
+**Is Zend a bank?**
+No. Zend doesn't hold accounts like a bank, lend money or issue cards. It's a network for sending
+money between people and the apps they use.
+
+**Is my money safe?**
+Your money moves only when you confirm it. Money links are held safely until the rules say who
+gets it, and if nobody collects in time, it comes back to you.
+*Don't say "Zend can't touch your money" or "Zend never holds your money" until legal signs it off.*
+
+**How is it free? How does Zend make money?**
+Zend pays the small cost of moving money between people, so sending to each other is free.
+Cashing out to a bank has a small fee. Our bigger business is people building on Zend: apps,
+shops, agents and devices that use the network.
+*Builder pricing is still being decided. Don't describe it or give numbers on the record.*
+
+**Where does Zend work?**
+Anywhere you can open the web app at app.usezend.app. Amounts show in the local currency of about
+190 countries. Adding money is by Nigerian bank transfer today, and you can cash out to banks in
+Nigeria, the US, the UK and the euro area.
+
+**Is there an app?**
+Zend is on the web at app.usezend.app. The phone apps are coming to the stores. *Don't give dates.*
+
+**Are my chats private?**
+Your payments start private, and you choose who sees each one. You can block or report anyone.
+*Chats aren't end-to-end encrypted. If asked directly, say so plainly: "Chats are protected in
+transit and on our servers, but they aren't end-to-end encrypted yet."* (Confirm the first half
+with engineering before using it.)
+
+**What does the check mark mean?**
+That a real person, not an automated account, completed a short live selfie check on that account.
+It doesn't confirm their name. Zend doesn't keep the selfie.
+
+**Does the check mark mean one person has only one account?**
+Not today. It means a real person is behind the account. *Don't mention the palm plan in public.*
+
+**How many people use Zend?**
+We haven't shared numbers yet.
+
+**What happened to ZendFi?**
+ZendFi was our earlier product for online businesses. Zend is what we build now: a money network
+for people and the apps they use.
+
+## About Ziro
+
+**Can I pay with my palm now?**
+Not yet. Ziro is coming soon, starting small. It won't take real payments until it works equally
+well for everyone.
+
+**Do you store a photo of my palm?**
+No. Your phone turns your palm's lines into a pattern of numbers. The photo never leaves your phone.
+The pattern is locked and only read inside sealed hardware.
+
+**Couldn't someone use a photo of my hand?**
+Ziro flashes colours on your palm that change every time. A real, living hand reflects them in a
+way a photo, a screen or a recording can't fake in time. Bigger payments also need your Ziro PIN.
+
+**What if someone looks like me?**
+When there's any doubt, Ziro asks for your PIN. You set your own limits, and Ziro won't switch on
+until it clears a strict bar for telling people apart, for every skin tone.
+
+**Can Zend track me with my palm?**
+No. Ziro uses your palm only to pay, only when you hold it up, and only for the limits you set.
+*Don't discuss future identity uses in public. See `04-ziro.md`.*
+
+**Will you sell my palm data?**
+Never. And if you turn off palm pay, your palm pattern is destroyed.
+
+**What if a payment wasn't me?**
+Tap "Wasn't me" on the notification and palm pay pauses at once while Zend looks into it.
+*Don't promise refunds; the policy isn't final.*
+
+**What does it cost sellers?**
+A small Ziro fee per payment, nothing monthly. *Don't quote the rate until it's final.*
+
+## About building
+
+**Can anyone build on Zend?**
+Yes. Any Zend account can create an app in minutes. Private apps go live straight away and say
+they haven't been checked by Zend. Public apps in Discover are reviewed.
+
+**Is it an open protocol?**
+No. Zend is open for anyone to build on, with free, MIT-licensed SDKs and public docs. Zend runs
+the platform, reviews public apps and sets the limits.
+
+**Can an AI agent spend my money?**
+Only an automated account you approve, inside limits you set, and it's marked **Automated** for
+everyone. Apps can also ask for a spending limit, which you can lower or turn off at any time.
+
+**Does it cost developers anything?**
+It's free to start: there's no platform fee today, and Zend covers network costs up to a monthly
+budget per app. *Builder pricing is being decided; never promise it stays free.*
+
+**Can devices take my money?**
+No. A device can only ask you to pay. It can't hold money, send money or see your balance.

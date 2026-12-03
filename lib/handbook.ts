@@ -1,11 +1,12 @@
-// Reads the handbook from docs/marketing/*.md at build time. The markdown is the single source:
-// edit the .md files, rebuild, and the site follows. Nothing here runs in the browser.
+// Reads the handbook from ./content/*.md at build time. ./content is a copy of docs/marketing
+// made by scripts/sync-content.mjs (it runs before dev and build). Edit docs/marketing, not
+// ./content. Nothing here runs in the browser.
 
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { Marked, type Tokens } from "marked";
 
-export const DOCS_DIR = join(process.cwd(), "..", "docs", "marketing");
+export const DOCS_DIR = join(process.cwd(), "content");
 
 export type Chapter = {
   file: string;

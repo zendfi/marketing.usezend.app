@@ -4,6 +4,9 @@
   "private": true,
   "description": "The Zend marketing handbook (marketing.usezend.app). Built from docs/marketing/*.md.",
   "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "predev": "node scripts/sync-content.mjs",
+    "prebuild": "node scripts/sync-content.mjs",
     "dev": "next dev",
     "build": "next build",
     "preview": "npx --yes serve out",
