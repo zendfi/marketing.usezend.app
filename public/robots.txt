@@ -1,3 +1,35 @@
-# Internal handbook. Not for search engines.
-User-agent: *
+# Zend marketing handbook. Internal: not for search engines or AI training.
+# Assistants reading it on a team member's behalf (Claude, Gemini, ChatGPT and others) are welcome.
+# Every response also carries "X-Robots-Tag: noindex" (vercel.json), so nothing is indexed.
+
+# Search engines.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Slurp
+User-agent: DuckDuckBot
+User-agent: Baiduspider
+User-agent: YandexBot
+User-agent: Applebot
+User-agent: Amazonbot
+User-agent: Claude-SearchBot
+User-agent: OAI-SearchBot
+# AI training and bulk crawlers.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: FacebookBot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: ImagesiftBot
 Disallow: /
+
+# Everyone else, including assistants fetching a page for a person.
+User-agent: *
+Allow: /

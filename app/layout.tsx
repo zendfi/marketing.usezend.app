@@ -19,8 +19,9 @@ const geist = localFont({
 export const metadata: Metadata = {
   title: { default: "Zend marketing handbook", template: "%s · Zend marketing handbook" },
   description: "How Zend tells its story: vision, positioning, product truth, voice, visuals and copy. Team only.",
-  // Internal. Never indexed, even if the access gate is ever misconfigured.
-  robots: { index: false, follow: false, nocache: true },
+  // Internal: never indexed. Following links is allowed so assistants reading the handbook for
+  // a team member can move from /llms.txt to the chapters (see public/robots.txt).
+  robots: { index: false, follow: true, nocache: true },
 };
 
 export const viewport: Viewport = { themeColor: "#F2F1ED", width: "device-width", initialScale: 1 };

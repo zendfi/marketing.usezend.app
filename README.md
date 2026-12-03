@@ -1,7 +1,7 @@
-# Zend marketing handbook (marketing.usezend.app)
+# Zend marketing handbook
 
 The marketing team's handbook as a website, in usezend.app's look. **Team only**: it contains the
-business plan, the identity vision and spokesperson answers, so it must sit behind a login.
+business plan, the identity vision and spokesperson answers, so keep its address within the team.
 
 ## Where the words live
 
@@ -27,7 +27,7 @@ The `/ai/` page walks the team through it. In short:
 
 - **Web apps (claude.ai, Gemini, ChatGPT):** download `/zend-handbook-for-ai.md` (instructions plus
   every chapter) and add it to a Claude Project, Gemini Gem or ChatGPT project, then paste
-  `/assistant-instructions.md` into its instructions. Works behind the login, because people
+  `/assistant-instructions.md` into its instructions. Works even behind a login, because people
   upload the file themselves.
 - **Desktop and coding tools (Claude Desktop, Claude Code, Gemini CLI, Codex, Cursor, VS Code):**
   connect the handbook server, `node marketing-site/mcp/server.mjs`. It speaks MCP over stdio,
@@ -35,7 +35,7 @@ The `/ai/` page walks the team through it. In short:
   Tools: `search_handbook`, `read_chapter`, `list_chapters`, `check_copy` (the same rules as the
   copy checker). It also offers every chapter as a resource, and `write_copy` / `review_copy` prompts.
 - **Plain text:** `/llms.txt`, `/llms-full.txt` and `/md/<chapter>.md`, plus a **Copy for AI**
-  button on every chapter. These are behind the site's login too.
+  button on every chapter. Assistants that read the web can fetch these directly.
 
 The assistant's rules are in `docs/marketing/assistant-instructions.md`; edit them there. The
 word rules for the checker and the server are in `lib/word-rules.json`. The AI files are written
@@ -59,20 +59,24 @@ npm run preview    # serve out/
 - **Tools:** a copy checker (banned words, claims we can't make, hype), a borderless line maker
   using the cast, and the palette with click-to-copy.
 
-## Hosting at marketing.usezend.app
+## Hosting
 
 `npm run build` makes a plain static site in `out/`. Any static host works. On Vercel: framework
 Next.js, build command `npm run build`, output directory `out`.
 
-**Put it behind a login before it has a public address.** Two options:
+Today it's on a hard-to-guess Vercel address with no login. Links inside the AI files use the
+project's production address automatically on Vercel (`VERCEL_PROJECT_PRODUCTION_URL`); set
+`HANDBOOK_URL` to override. Off Vercel, they're relative.
 
-1. **Cloudflare Pages + Cloudflare Access (recommended).** Pages builds `marketing-site`
-   (build command `npm run build`, output `out`). Access puts a sign-in in front of the domain;
-   allow `@usezend.app` Google accounts or a list of emails. Free for a small team.
-2. **Vercel**, like the other sites, with Vercel's deployment protection turned on for the
-   project. Check your plan covers protecting a custom domain.
+**Who can read it**
 
-Then add a `marketing` CNAME for `usezend.app` pointing at the host.
-
-The site also tells search engines to stay away (`robots.txt` and a `noindex` tag). That's a
-backstop, not access control.
+- `public/robots.txt` lets assistants that fetch a page for a person (Claude, ChatGPT, Gemini,
+  Perplexity) read everything, and blocks search engines and AI training crawlers by name.
+- Every response carries `X-Robots-Tag: noindex, noarchive` (`vercel.json`) and pages carry a
+  `noindex` tag, so nothing is indexed even if a crawler ignores robots.txt.
+- None of this is access control. The address is the only protection: anyone with it can read
+  the handbook. To add a login later, use Vercel's deployment protection or Cloudflare Access.
+  An assistant then can't fetch the site on its own; people use the knowledge file or the
+  handbook server instead (see "Use with AI").n later, use Vercel's deployment protection or Cloudflare Access.
+  An assistant then can't fetch the site on its own; people use the knowledge file or the
+  handbook server instead (see "Use with AI").

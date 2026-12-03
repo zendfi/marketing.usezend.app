@@ -6,7 +6,13 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const SITE = dirname(dirname(fileURLToPath(import.meta.url)));
-export const SITE_URL = "https://marketing.usezend.app";
+/**
+ * Where the site lives, for links inside the AI files. Set HANDBOOK_URL to override. On Vercel it
+ * comes from the project's production address automatically. Elsewhere links are relative
+ * ("/md/ziro.md"), which still work once a file is opened from the site.
+ */
+const host = process.env.HANDBOOK_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
+export const SITE_URL = host.replace(/\/$/, "");
 
 /** docs/marketing when the whole repo is here (freshest), else the committed copy in content/. */
 export function contentDir() {

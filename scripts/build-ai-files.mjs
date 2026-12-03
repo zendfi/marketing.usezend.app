@@ -29,7 +29,7 @@ const index = [
   "",
   "> How Zend tells its story: vision, positioning, the claims register (what's live and what we must never say), Ziro, the builder platform, voice and word rules, visual identity, audiences, campaigns and copy, and answers to tough questions. Team only.",
   "",
-  `Built ${today}. Every chapter is also on the site at ${SITE_URL}/<chapter>/.`,
+  `Built ${today}. Every chapter is also on the site at ${SITE_URL || ""}/<chapter>/. Reading it for a team member is welcome; indexing and training aren't.`,
   "",
   "## Instructions",
   "",

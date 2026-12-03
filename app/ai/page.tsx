@@ -97,8 +97,8 @@ export default function UseWithAi() {
           <span id="ai-links">Plain-text versions.</span>
         </Reveal>
         <Reveal as="p" className="lede">
-          These sit behind the same login as the site, so an AI tool can only read them if it&rsquo;s signed in as you.
-          Every chapter page also has a Copy for AI button.
+          Give an assistant that can read the web a link to <code>/llms.txt</code> and ask it to follow the handbook.
+          Search engines and AI training crawlers are kept out. Every chapter page also has a Copy for AI button.
         </Reveal>
         <div className="doc">
           <div className="table">
