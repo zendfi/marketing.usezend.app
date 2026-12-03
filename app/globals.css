@@ -1634,3 +1634,313 @@ blockquote:hover .copy,
     stroke-dashoffset: 0;
   }
 }
+
+/* ── Responsive ──────────────────────────────────────────────── */
+
+.pill-short,
+.chapters-compact {
+  display: none;
+}
+
+/* Long words, URLs and code never push a page wider than the screen. */
+.chapter {
+  grid-template-columns: 210px minmax(0, 1fr) 220px;
+}
+/* break-word (not anywhere) so table columns keep their natural minimum width. */
+.chapter-body,
+.doc,
+.doc p,
+.doc li,
+.doc td {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.doc th {
+  white-space: nowrap;
+}
+@media (min-width: 641px) {
+  .doc td:first-child {
+    min-width: 8.5em;
+  }
+}
+@media (hover: none) {
+  .hero-note {
+    display: none;
+  }
+}
+.doc code {
+  overflow-wrap: anywhere;
+}
+.chapter-title {
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+/* The travelling note fits its column at every width. */
+.travel {
+  width: min(380px, 100%);
+}
+.landed {
+  max-width: calc(100% + 32px);
+}
+
+@media (max-width: 1180px) {
+  .chapter {
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero {
+    min-height: auto;
+    padding-top: 112px;
+  }
+  .hero-visual {
+    padding-top: 8px;
+  }
+}
+
+/* Phones and small tablets: one column, chapter list becomes a menu at the top. */
+@media (max-width: 820px) {
+  .chapter {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 96px;
+  }
+  .chapters {
+    display: none;
+  }
+  .chapters-compact {
+    display: block;
+    margin: 0 0 32px;
+    border-radius: 16px;
+    background: rgba(255, 254, 252, 0.7);
+    box-shadow: inset 0 0 0 1px var(--line);
+    font-size: 15px;
+  }
+  .chapters-compact summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+  }
+  .chapters-compact summary::-webkit-details-marker {
+    display: none;
+  }
+  .chapters-compact summary > span:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .chapters-compact-hint {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .chapters-compact-hint::after {
+    content: " ▾";
+  }
+  .chapters-compact[open] .chapters-compact-hint::after {
+    content: " ▴";
+  }
+  .chapters-compact ol {
+    list-style: none;
+    padding: 4px 16px 14px;
+    display: grid;
+  }
+  .chapters-compact li a {
+    display: flex;
+    gap: 10px;
+    padding: 9px 0;
+    color: var(--muted);
+    box-shadow: 0 -1px 0 var(--line);
+  }
+  .chapters-compact li a[aria-current] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .chapter-head {
+    margin-bottom: 32px;
+  }
+  .filter {
+    top: 72px;
+    margin-top: -8px;
+  }
+  .tools {
+    padding-top: 104px;
+  }
+}
+
+/* Phones: tables become stacked rows, each value under its column name. Still no boxes. */
+@media (max-width: 640px) {
+  .doc .table {
+    overflow: visible;
+    margin: 0;
+  }
+  .doc table,
+  .doc tbody,
+  .doc tr,
+  .doc td {
+    display: block;
+    width: 100%;
+  }
+  .doc thead {
+    display: none;
+  }
+  .doc tbody tr {
+    padding: 14px 0;
+    box-shadow: 0 1px 0 var(--line);
+  }
+  .doc tbody tr:first-child {
+    box-shadow: 0 -1px 0 var(--ink), 0 1px 0 var(--line);
+  }
+  .doc tbody tr:hover {
+    background: none;
+  }
+  .doc td {
+    padding: 3px 0;
+    box-shadow: none;
+  }
+  .doc td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .doc td[data-label=""]::before {
+    display: none;
+  }
+  .doc td:first-child {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .doc td:first-child::before {
+    display: none;
+  }
+  .doc td:empty {
+    display: none;
+  }
+
+  .doc h2 {
+    margin-top: 64px;
+  }
+  .doc blockquote {
+    padding: 44px 20px 20px 22px;
+    font-size: 17px;
+    transform: none;
+  }
+  .copy {
+    opacity: 1;
+  }
+  .copyable {
+    padding-right: 0;
+    padding-bottom: 36px;
+  }
+  .copy-inline {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: auto;
+    transform: none;
+  }
+
+  .pager {
+    grid-template-columns: 1fr;
+    margin-top: 64px;
+  }
+  .pager-next {
+    text-align: left;
+  }
+
+  .rules-body ol > li {
+    padding-left: 48px;
+    font-size: 17px;
+  }
+  .rules-body ol > li::before {
+    font-size: 40px;
+  }
+  .rules-body ol > li strong:first-child {
+    font-size: 19px;
+  }
+
+  .toc-item {
+    gap: 6px 14px;
+    padding: 20px 0;
+  }
+  .toc-item:hover {
+    padding-left: 0;
+  }
+
+  .search {
+    margin-top: 72px;
+  }
+  .search-box input {
+    font-size: 17px;
+    padding: 18px;
+  }
+  .search-foot {
+    display: none;
+  }
+
+  .checker-preview,
+  .checker textarea {
+    font-size: 16px;
+  }
+  .palette-row {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 18px;
+  }
+  .footer-nav {
+    margin-left: 0;
+  }
+}
+
+/* Small phones. */
+@media (max-width: 420px) {
+  .header-nav {
+    gap: 10px;
+  }
+  .brand-tag {
+    display: none;
+  }
+  .pill-long {
+    display: none;
+  }
+  .pill-short {
+    display: inline;
+  }
+  .hero-title {
+    font-size: clamp(38px, 12vw, 48px);
+  }
+  .chapter-title {
+    font-size: clamp(34px, 10.5vw, 44px);
+  }
+  .section-title {
+    font-size: clamp(32px, 10vw, 40px);
+  }
+  .final-title {
+    font-size: clamp(42px, 13vw, 56px);
+  }
+  .landed {
+    font-size: 13px;
+    padding-right: 14px;
+  }
+  .note {
+    padding: 18px;
+  }
+  .note-from {
+    left: 18px;
+    bottom: 16px;
+  }
+  .hero-actions {
+    gap: 18px;
+  }
+}

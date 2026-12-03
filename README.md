@@ -5,8 +5,12 @@ business plan, the identity vision and spokesperson answers, so it must sit behi
 
 ## Where the words live
 
-The site has no copy of its own. Every chapter is rendered at build time from
-`../docs/marketing/*.md`. To change the handbook, edit the markdown, rebuild, redeploy.
+Edit **`docs/marketing/*.md`** in the main repo. Never edit `marketing-site/content/` by hand.
+
+`npm run dev` and `npm run build` first run `scripts/sync-content.mjs`, which copies
+`../docs/marketing` into `content/`. **Commit `content/`.** Hosts that only see this folder, like
+Vercel with `marketing-site` as the project, have no `../docs`, so they build from the committed
+copy. So after editing the handbook: run `npm run sync` (or any build), commit `content/`, push.
 
 - Chapter order and slugs come from the file names (`03-product-truth.md` → `/product-truth/`).
 - Chapter descriptions come from the table in `docs/marketing/README.md`.
@@ -37,9 +41,8 @@ npm run preview    # serve out/
 
 ## Hosting at marketing.usezend.app
 
-`npm run build` makes a plain static site in `out/`. Any static host works. The build reads
-`../docs/marketing`, so the host must build from the whole repo with `marketing-site` as the
-project folder.
+`npm run build` makes a plain static site in `out/`. Any static host works. On Vercel: framework
+Next.js, build command `npm run build`, output directory `out`.
 
 **Put it behind a login before it has a public address.** Two options:
 

@@ -98,7 +98,7 @@ function decorate(html: string): string {
   const words = STATUS.join("|");
   return html
     .replace(new RegExp(`<strong>(${words})</strong>`, "g"), (_, w) => badge(w))
-    .replace(new RegExp(`<td>(${words})((?:\\s*\\([^<]*\\))?)(:?)`, "g"), (_, w, rest, colon) => `<td>${badge(w, rest.trim())}${colon ? " " : ""}`)
+    .replace(new RegExp(`(<td[^>]*>)(${words})((?:\\s*\\([^<]*\\))?)(:?)`, "g"), (_, td, w, rest, colon) => `${td}${badge(w, rest.trim())}${colon ? " " : ""}`)
     .replace(new RegExp(`(?<=[>\\s.])(${words}): `, "g"), (_, w) => `${badge(w)} `);
 }
 
@@ -137,9 +137,12 @@ export function render(file: string, opts: { dropTitle?: boolean } = {}): Render
         return `<a href="${to}"${ext ? ' target="_blank" rel="noreferrer"' : ""}>${this.parser.parseInline(tokens)}</a>`;
       },
       table(this: { parser: { parseInline: (t: Tokens.Generic[]) => string } }, token: Tokens.Table) {
-        const cell = (c: Tokens.TableCell, tag: "th" | "td") => `<${tag}>${this.parser.parseInline(c.tokens)}</${tag}>`;
-        const head = `<tr>${token.header.map((c) => cell(c, "th")).join("")}</tr>`;
-        const body = token.rows.map((r) => `<tr>${r.map((c) => cell(c, "td")).join("")}</tr>`).join("\n");
+        // Each cell carries its column name, so phones can show rows as stacked label/value pairs.
+        const labels = token.header.map((c) => plain(c.text).replace(/"/g, "&quot;"));
+        const head = `<tr>${token.header.map((c) => `<th>${this.parser.parseInline(c.tokens)}</th>`).join("")}</tr>`;
+        const body = token.rows
+          .map((r) => `<tr>${r.map((c, i) => `<td data-label="${labels[i] ?? ""}">${this.parser.parseInline(c.tokens)}</td>`).join("")}</tr>`)
+          .join("\n");
         return `<div class="table"><table><thead>${head}</thead><tbody>${body}</tbody></table></div>\n`;
       },
     },

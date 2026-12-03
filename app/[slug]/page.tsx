@@ -47,6 +47,29 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
       </aside>
 
       <article className="chapter-body">
+        {/* Phones and small tablets: the chapter list as a compact menu above the page. */}
+        <details className="chapters-compact">
+          <summary>
+            <span className="chapters-n">{c.number}</span>
+            <span>{c.title}</span>
+            <span className="chapters-compact-hint">All chapters</span>
+          </summary>
+          <ol>
+            {all.map((x) => (
+              <li key={x.slug}>
+                <a href={`/${x.slug}/`} aria-current={x.slug === slug ? "page" : undefined}>
+                  <span className="chapters-n">{x.number}</span>
+                  {x.title}
+                </a>
+              </li>
+            ))}
+            <li>
+              <a href="/tools/" className="chapters-tools">
+                Tools →
+              </a>
+            </li>
+          </ol>
+        </details>
         <header className="chapter-head">
           <p className="kicker">Chapter {c.number}</p>
           <h1 className="chapter-title">{c.title}</h1>
