@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { CopyFile } from "@/components/CopyFile";
 import { DocEnhancer } from "@/components/DocEnhancer";
 import { PageMenu } from "@/components/PageMenu";
 import { chapter, chapters, render } from "@/lib/handbook";
@@ -44,6 +45,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         <a href="/tools/" className="chapters-tools">
           Tools →
         </a>
+        <a href="/ai/" className="chapters-tools">
+          Use with AI →
+        </a>
       </aside>
 
       <article className="chapter-body">
@@ -74,6 +78,15 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
           <p className="kicker">Chapter {c.number}</p>
           <h1 className="chapter-title">{c.title}</h1>
           {c.blurb && <p className="lede">{c.blurb}</p>}
+          <div className="chapter-ai">
+            <CopyFile href={`/md/${c.slug}.md`} label="Copy for AI" className="pill pill-sm pill-soft" />
+            <a href={`/md/${c.slug}.md`} className="text-link" target="_blank" rel="noreferrer">
+              Markdown
+            </a>
+            <a href="/ai/" className="text-link">
+              Use with AI →
+            </a>
+          </div>
         </header>
         <DocEnhancer hasStatus={hasStatus} />
         <div className="doc" dangerouslySetInnerHTML={{ __html: html }} />

@@ -5,8 +5,9 @@
   "description": "The Zend marketing handbook (marketing.usezend.app). Built from docs/marketing/*.md.",
   "scripts": {
     "sync": "node scripts/sync-content.mjs",
-    "predev": "node scripts/sync-content.mjs",
-    "prebuild": "node scripts/sync-content.mjs",
+    "predev": "node scripts/sync-content.mjs && node scripts/build-ai-files.mjs",
+    "prebuild": "node scripts/sync-content.mjs && node scripts/build-ai-files.mjs",
+    "mcp": "node mcp/server.mjs",
     "dev": "next dev",
     "build": "next build",
     "preview": "npx --yes serve out",

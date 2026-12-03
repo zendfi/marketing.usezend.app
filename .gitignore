@@ -4,3 +4,9 @@ out
 next-env.d.ts
 *.tsbuildinfo
 .vercel
+# Made by scripts/build-ai-files.mjs on every build
+public/md/
+public/llms.txt
+public/llms-full.txt
+public/assistant-instructions.md
+public/zend-handbook-for-ai.md

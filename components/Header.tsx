@@ -46,6 +46,9 @@ export function Header() {
             <a href="/tools/" className="header-link">
               Tools
             </a>
+            <a href="/ai/" className="header-link">
+              Use with AI
+            </a>
             <a href="/product-truth/" className="pill pill-ink pill-sm" aria-label="Check a claim">
               <span className="pill-long">Check a claim</span>
               <span className="pill-short" aria-hidden="true">
