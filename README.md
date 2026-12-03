@@ -1,0 +1,55 @@
+# Zend marketing handbook (marketing.usezend.app)
+
+The marketing team's handbook as a website, in usezend.app's look. **Team only**: it contains the
+business plan, the identity vision and spokesperson answers, so it must sit behind a login.
+
+## Where the words live
+
+The site has no copy of its own. Every chapter is rendered at build time from
+`../docs/marketing/*.md`. To change the handbook, edit the markdown, rebuild, redeploy.
+
+- Chapter order and slugs come from the file names (`03-product-truth.md` → `/product-truth/`).
+- Chapter descriptions come from the table in `docs/marketing/README.md`.
+- The home page reuses `README.md`'s "Zend in one breath", "Five rules" and "Status labels".
+- **LIVE**, **ROLLING OUT**, **COMING** and **VISION** in bold or in a table cell become coloured
+  labels, and pages with them get a status filter.
+- Quotes (`> …`) become paper notes with a Copy button; so do the copy bank's headlines and posts.
+- Hex codes in backticks (`` `#FF4D1A` ``) become click-to-copy swatches.
+- The copy checker's rules are in `lib/words.ts`. Change them with `06-voice-and-language.md`.
+
+## Run it
+
+```bash
+cd marketing-site
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # static site in out/
+npm run preview    # serve out/
+```
+
+## What's on it
+
+- **Home:** the one-breath summary, a note travelling the world, the five rules, the chapters.
+- **Chapters:** side navigation, "On this page" that follows your reading, next and previous.
+- **Search:** press `/` or Ctrl/⌘-K anywhere. The index is built from every section.
+- **Tools:** a copy checker (banned words, claims we can't make, hype), a borderless line maker
+  using the cast, and the palette with click-to-copy.
+
+## Hosting at marketing.usezend.app
+
+`npm run build` makes a plain static site in `out/`. Any static host works. The build reads
+`../docs/marketing`, so the host must build from the whole repo with `marketing-site` as the
+project folder.
+
+**Put it behind a login before it has a public address.** Two options:
+
+1. **Cloudflare Pages + Cloudflare Access (recommended).** Pages builds `marketing-site`
+   (build command `npm run build`, output `out`). Access puts a sign-in in front of the domain;
+   allow `@usezend.app` Google accounts or a list of emails. Free for a small team.
+2. **Vercel**, like the other sites, with Vercel's deployment protection turned on for the
+   project. Check your plan covers protecting a custom domain.
+
+Then add a `marketing` CNAME for `usezend.app` pointing at the host.
+
+The site also tells search engines to stay away (`robots.txt` and a `noindex` tag). That's a
+backstop, not access control.
