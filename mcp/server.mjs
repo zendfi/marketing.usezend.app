@@ -38,7 +38,7 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string", description: "What to look for, e.g. \"money links\", \"encrypted chats\", \"Ziro fee\", \"one person one account\"." },
+        query: { type: "string", description: "What to look for, e.g. \"money links\", \"encrypted chats\", \"Ziro fee\", \"ZendID\", \"one person one account\"." },
         limit: { type: "integer", minimum: 1, maximum: 12, description: "How many sections to return (default 5)." },
       },
       required: ["query"],

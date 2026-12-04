@@ -59,7 +59,7 @@ export function DocEnhancer({ hasStatus }: { hasStatus: boolean }) {
             b.type = "button";
             b.className = "copy copy-inline";
             b.textContent = "Copy";
-            b.addEventListener("click", () => copy((li.firstChild?.textContent ?? li.innerText).replace(/^\(Ziro, COMING\)\s*/, "").trim(), b));
+            b.addEventListener("click", () => copy((li.firstChild?.textContent ?? li.innerText).replace(/^\((ZendID|Ziro), COMING\)\s*/, "").trim(), b));
             li.appendChild(b);
           });
         }

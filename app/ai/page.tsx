@@ -9,7 +9,7 @@ const TRY = [
   "Write three posts for the “Borders are for maps” campaign, for families abroad.",
   "Review this caption before I post it: …",
   "Can we say Zend chats are private?",
-  "Write the Ziro teaser for a campus poster. What can't we say?",
+  "Write the ZendID teaser for a poster, with Ziro as its first app. What can't we say?",
   "Turn the 100-word boilerplate into a 30-second video script.",
 ];
 

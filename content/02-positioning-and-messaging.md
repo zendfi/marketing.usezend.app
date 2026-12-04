@@ -14,7 +14,8 @@ currency, apps and devices can use it too"), not with what it isn't.
 > network that lets them pay anyone, anywhere, as easily as sending a message. Unlike payment apps
 > that stop at a border or a bank, Zend works in chats, links, email and paper codes, shows money in
 > each person's own currency, and is open for anyone to build on: apps, websites, agents and
-> hardware. With Ziro, it's heading towards payments that need nothing but your palm.
+> hardware. With ZendID, it's heading towards an internet that knows it's really you: your
+> @name, proven by your palm, starting with palm pay at the counter (Ziro).
 
 ## The lines
 
@@ -25,7 +26,10 @@ currency, apps and devices can use it too"), not with what it isn't.
 | Support line | **Money, as easy as a text.** | LIVE (film) |
 | Sign-off | **Go make someone's day.** | LIVE |
 | Builders | **Build on the money network for the internet.** | LIVE (developer docs) |
-| Ziro | **Pay with your palm.** | COMING |
+| ZendID | **Your @name. Proven by your palm.** | COMING |
+| ZendID, the why | **The internet, with people in it.** | COMING |
+| ZendID, the use | **A ticket knows who's holding it. ZendID knows whose it is.** | COMING |
+| Ziro (ZendID at the counter) | **Pay with your palm.** | COMING |
 | Ziro sign-off | **The future of paying is in your hands.** | COMING |
 
 Recommendation: keep **Cash that works anywhere** as the one consumer tagline. The draft builder
@@ -39,7 +43,9 @@ lines above, so changing now would split the brand.
 | Company, network, app | **Zend** | ZendFi, Zend Finance. "Zend!" is the old waitlist name; use "Zend" in new work. |
 | The verb | "Zend me", "I'll Zend you" | "Zent" in formal copy (fine in playful social). |
 | Apps built on Zend | **ZApps** | mini apps |
-| Palm pay | **Ziro** ("Ziro by Zend") | Zero, ZIRO |
+| Proving it's really you | **ZendID** ("ZendID by Zend") | Zend ID, ZENDID (except on the seal art), Zend Identity, "your Zend ID card" |
+| Palm pay | **Ziro**, "Ziro, a ZendID app" or "ZendID at the counter" | Zero, ZIRO |
+| Someone's name on Zend | **@name** ("your @name") | tag, Zend tag, handle, username (in consumer copy) |
 | A link that holds money | **money link** | give link, zlink, escrow link |
 | A link that asks for money | **ask link** | payment request (in consumer copy) |
 | What you do with a money link | **collect**, **take back** | claim, reclaim |
@@ -57,7 +63,7 @@ Never use a pillar without proof.
 | **Anywhere** | Borders are for maps. Send to a name; it shows up in their currency. | Your users are already everywhere. So is their money. | Amounts shown in the local currency of about 190 countries. Sends to @names and emails. Cash out to banks in Nigeria, the US, the UK and the euro area. |
 | **Social** | Every payment is a moment. React, reply, laugh about it later. | Your app lives in the chats and feed people already open every day. | Payments in chats, a feed with reactions and comments, private by default. App cards in chats. |
 | **Free and simple** | Free between people. Sign in with Google. | You never build a sign-up screen or a payment screen. | No fee between people. Google sign-in, no long code to write down. Zend draws every money screen for apps. |
-| **Real people** | A check mark means a real person, not an automated account. | Know a real person is behind each user: apps see a yes or no, nothing more. | The real-person check is live; apps can read whether someone passed it. |
+| **Real people** | A check mark means a real person, not an automated account. Next, ZendID: your @name, proven by your palm. | Know a real person is behind each user: apps see a yes or no, nothing more. | The real-person check is live; apps can read whether someone passed it. ZendID is COMING: never use it as proof. |
 | **Yours** | Your money moves only when you say so. | Money only moves when its owner confirms. You never hold your users' money. | Every send is confirmed by the owner. Apps and automated accounts work within limits the person sets. |
 | **Built on** | Games and tools built on Zend can ask, pay and run fair draws. | Build inside Zend, on any website, as an agent or in hardware. | ZApps SDK, Pay with Zend for websites, automated accounts, devices. Free, MIT-licensed SDKs and public docs. |
 
@@ -71,11 +77,12 @@ Never use a pillar without proof.
 | People not on Zend yet | It works even if they aren't on Zend. | Send a link or an email. They sign in with Google and it's theirs. |
 | Sellers (today) | Get paid with a link, a QR or a name. | Ask links can be paid from Zend or by Nigerian bank transfer. |
 | Sellers (Ziro, COMING) | Your phone is the till. | Customers pay with their palm. Money lands in your Zend. |
+| Everyone (ZendID, COMING) | Your @name. Proven by your palm. | They learn it's really you. Never your palm, your balance or your money. |
 | Developers | Build on the money network for the internet. | People, money and reach, included. You build the fun part. |
 | AI and agent builders | Give your agent a way to pay, with limits people set. | Automated accounts are marked as automated and stay inside the owner's limits. |
 | Hardware makers | Put a price on anything with a power switch. | A washing machine, a gym door, a pop-up stall: devices ask, people pay, the owner gets paid. |
 | Partners and press | Zend is a money network where every person has an @name and anyone can build apps that move money. | It works across borders and shows money in each person's own currency. |
-| Investors | The internet has a network for messages, photos and video. Zend is the network for money between people, and it earns when others build on it. | And with Ziro, it's heading to one real person, one Zend: identity the internet has never had. |
+| Investors | The internet has a network for messages, photos and video. Zend is the network for money between people, and it earns when others build on it. | Next is ZendID: your @name, proven by your palm, with Ziro as its first application. Later, one real person counted once: identity the internet has never had (VISION). |
 
 ## Proof points
 

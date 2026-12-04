@@ -84,7 +84,7 @@ export function Search({ onClose }: { onClose: () => void }) {
         <input
           ref={input}
           value={q}
-          placeholder="Search: “encrypted”, “Ziro fee”, “money link”…"
+          placeholder="Search: “encrypted”, “ZendID”, “money link”…"
           onChange={(e) => {
             setQ(e.target.value);
             setActive(0);

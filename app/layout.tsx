@@ -46,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
             <nav className="footer-nav" aria-label="Footer">
               <a href="https://usezend.app">usezend.app</a>
+              <a href="https://usezend.app/zendid">ZendID</a>
               <a href="https://usezend.app/ziro">Ziro</a>
               <a href="https://developers.usezend.app">Developers</a>
             </nav>

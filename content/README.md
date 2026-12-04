@@ -10,7 +10,8 @@ the product changes, update `03-product-truth.md` first; everything else points 
 to a name, in a chat, as a link, by email, even as a code on a scrap of paper. It shows up in their
 own currency, wherever they live. And Zend isn't only an app. Anyone can build on it: apps that
 live inside your chats, websites that take payments, automated accounts that pay within your
-limits, and devices like a gym door or a washing machine. Next comes **Ziro**: pay in person with
+limits, and devices like a gym door or a washing machine. Next comes **ZendID**: your @name, proven by your
+palm, so anything can know it's really you. Its first application is **Ziro**: pay in person with
 your palm, with nothing in your hands.
 
 ## Read in this order
@@ -20,7 +21,7 @@ your palm, with nothing in your hands.
 | 01 | [Vision and story](01-vision-and-story.md) | Why Zend exists, what we believe, where we're going. Start here. |
 | 02 | [Positioning and messaging](02-positioning-and-messaging.md) | The category, the lines for each audience, the message house, how we compare. |
 | 03 | [Product truth](03-product-truth.md) | **The claims register.** What's live, what's coming, the numbers you can quote, what you must never say. Check every claim here. |
-| 04 | [Ziro](04-ziro.md) | Palm pay today, and the identity vision with its guardrails. |
+| 04 | [ZendID and Ziro](04-zendid.md) | ZendID (your @name, proven by your palm), Ziro (palm pay, its first application), and the guardrails for both. |
 | 05 | [Build on Zend](05-build-on-zend.md) | Apps, agents, hardware and websites: the builder story. |
 | 06 | [Voice and language](06-voice-and-language.md) | How Zend sounds, the word rules, the example cast. |
 | 07 | [Visual identity](07-visual-identity.md) | Colour, type, layout, illustration, motion, logo. |
@@ -48,8 +49,8 @@ Every feature and claim in these docs carries one of four labels. Use them in br
    currency, and spread examples across the world. Lagos is one stop, not the centre.
 4. **Never "instant", never invented numbers.** Say "in seconds". We publish no user or volume
    figures yet.
-5. **Ziro and identity go through founder and legal sign-off.** Palm data is sensitive personal
-   data, and the identity vision isn't built. See `04-ziro.md`.
+5. **ZendID and Ziro go through founder and legal sign-off.** Both are COMING, palm data is
+   sensitive personal data, and "one person, one account" is VISION only. See `04-zendid.md`.
 
 ## Sources
 
@@ -60,5 +61,7 @@ to check something with the product team:
 - Launch switches for app features: `zendapp/lib/src/core/zend_features.dart`.
 - Word rules: `.kiro/steering/user-facing-language.md`.
 - Builder positioning draft: `zend-docs/drafts/positioning.md`; developer docs: `zend-docs/`.
-- Ziro: `.kiro/specs/ziro-palm-pay/` (requirements, design, go-live).
+- ZendID: `.kiro/specs/zendid/` (requirements, design, tasks); public page `zend-site/app/zendid/`.
+- Ziro: `.kiro/specs/ziro-palm-pay/` (requirements, design, go-live); the @name check in
+  `src/ziro/` and `ziro/enclave/`.
 - Human badge: `.kiro/specs/human-badge/requirements.md`.

@@ -66,6 +66,23 @@ through a bridge.
   check-in.
 - **Line:** "Put a price on anything with a power switch."
 
+## Coming next: ZendID for builders
+
+Status: **COMING** (designed, not built). Not available to builders yet. Don't take sign-ups or
+promise access.
+
+Today an app can know a **real person** is behind an account (the check mark: yes or no). ZendID
+will let an app ask a sharper question: **"Is this really @them?"** The person gives their @name,
+their palm proves it, and the app gets a yes. It never sees the palm, the person's balance or
+their money, and it can't search for anyone by palm.
+
+- **Ideas to show:** a ticket that only works in its owner's hand, a vote only @minji can cast,
+  a sign-up that knows a real, specific person is there, a gym pass nobody can borrow.
+- **Line:** "Know it's really @them." Always with "coming soon".
+- **Careful:** never "verified identity", "KYC" or "one person, one account" for ZendID. Pricing
+  for apps using ZendID isn't set. **Ziro**, palm pay at the counter, is ZendID's first
+  application and is COMING too. Rules in `04-zendid.md`.
+
 ## Tools around the platform
 
 | Tool | What to say |

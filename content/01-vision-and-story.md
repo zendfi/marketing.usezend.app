@@ -30,9 +30,10 @@ automated accounts and physical devices all use the same people, the same money 
 chats. Every one of them makes the network more useful for everyone else.
 
 **5. You should be able to show it's you without carrying anything.**
-Not a card, not a phone, not a document. Your hand. Today a short selfie check shows a real person
-is behind an account. Ziro starts with paying in person with your palm. Where it goes is bigger:
-one real person, one Zend (see "Where we're going").
+Not a card, not a phone, not a document. Online, anyone can claim to be anyone. Today a short
+selfie check shows a real person is behind an account. Next, **ZendID** lets you prove your @name
+is really you, with your palm, and **Ziro** puts that to work at the counter. Where it goes is
+bigger still (see "Where we're going").
 
 ## Why Zend isn't "another fintech app"
 
@@ -46,7 +47,7 @@ Use it to frame, never to attack anyone by name.
 | Pays people who have the app. | Pays anyone you can reach. They collect with a Google sign-in. |
 | Turns payments into rows in a list. | Keeps the moment: the note, the emoji, the reply, the people. |
 | Is built by one company for its own features. | Is open for anyone to build on: apps, websites, agents and hardware, with people, money and reach included. |
-| Needs your card, your phone, your PIN. | Is heading towards needing nothing at all: your palm at the counter (Ziro). |
+| Needs your card, your phone, your PIN. | Is heading towards needing nothing at all: your @name, proven by your palm (ZendID), starting at the counter (Ziro). |
 
 The short version: **a payments app is a product. Zend is a network.**
 
@@ -60,7 +61,7 @@ where we're heading.
 | **People** | Everyone has an @name. One Zend identity that apps recognise. | LIVE: @names, Sign in with Zend for apps, the same person across every app. |
 | **Money** | Send, ask, money links, splits, prizes, pay-to-read. Shown in each person's currency. | LIVE: send, ask links, money links, QR. Apps add splits, prizes and draws. |
 | **Reach** | Money and apps show up where people already are: chats, the feed, links that open anywhere. | LIVE: chats, the feed, money links, app cards in chats. |
-| **You** | One real person, one Zend. Showing it's really you, anywhere, with nothing to carry. | LIVE: the "real person" check. COMING: Ziro palm pay. VISION: palm recognition in the check for one-person-one-account, then recognition beyond Zend. |
+| **You** | Showing it's really you, anywhere, with nothing to carry. | LIVE: the "real person" check. COMING: ZendID (your @name, proven by your palm) and Ziro, its first application (palm pay). VISION: one real person counted once, and ZendID wherever you choose. |
 
 ## Where we're going
 
@@ -71,14 +72,15 @@ code, in your own currency, free between people. Chats, groups and a private-by-
 A builder platform for apps, websites, automated accounts and devices.
 
 **Next (ROLLING OUT and COMING).** Group money and savings goals, sending to someone nearby
-without typing anything, paying offline, the phone apps in the stores, and **Ziro**: palm pay,
-starting with one university campus.
+without typing anything, paying offline, the phone apps in the stores, and **ZendID**: your
+@name, proven by your palm. Its first application is **Ziro**, palm pay at the counter, starting
+with one university campus.
 
-**Later (VISION).** Real one-to-one human identity. Ziro's palm recognition joins the real-person
-check, so one palm can belong to only one Zend: **one real person, one Zend**, without documents.
-Then it reaches beyond Zend. Your palm, with your permission, tells a door, a counter or an app
-"yes, this is really them", and nothing more. See `04-ziro.md` for the rules on telling this part
-of the story.
+**Later (VISION).** ZendID wherever you choose: a gate, a ballot, a sign-up, a door. You give
+your @name, your palm proves it, and they learn "it's really @them", and nothing more. Once palm
+matching is proven at the size of the whole network, ZendID could also say a person hasn't been
+counted twice: **one real person, one Zend**, without documents. See `04-zendid.md` for the rules
+on telling this part of the story.
 
 **The business.** Zend earns when others build on it. How builders are charged is still being
 decided (team only, see `03-product-truth.md`).
@@ -101,7 +103,8 @@ Publishable copy. It follows every word rule. Trim it, don't rewrite its claims.
 > be able to use the same money, the same names and the same chats. So Zend is a network anyone
 > can build on.
 >
-> Next, we're taking away the last thing you carry. Soon you'll be able to pay with your palm.
+> Next, we're making the internet know it's really you. Your @name, proven by your palm, with
+> nothing to carry. Coming soon, starting at the counter.
 >
 > Cash that works anywhere. Go make someone's day.
 
@@ -112,7 +115,7 @@ Useful context for interviews. Don't lead with it in public.
 - **2025:** ZendFi, a payments gateway for online merchants.
 - **Mid 2026:** Zend!, a consumer app built on one idea: "Send money like a text."
 - **Late 2026:** Zend, the social money network. New sign-in with Google (no codes to write down),
-  free sends between people, the builder platform, and the first work on Ziro.
+  free sends between people, the builder platform, and the first work on ZendID and Ziro.
 
 The arc is one sentence: **we started by helping businesses get paid, and learned the bigger
 problem was people paying people, across every border, in every place they already talk.**

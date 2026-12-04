@@ -13,7 +13,7 @@ Every post, ad or story belongs to one pillar. Aim for a mix across a month.
 | **Moments** | The human side of money | The birthday dinner, the rent split, the food parcel |
 | **Works in…** | Money in places money doesn't usually go | A link, an inbox, a scrap of paper, a game, the Moon |
 | **Built on Zend** | Apps, agents and devices on the network | A game nobody can rig, a washing machine that charges itself |
-| **The future** | Where it's heading | Ziro: pay with your palm (COMING) |
+| **The future** | Where it's heading | ZendID: your @name, proven by your palm, and Ziro, paying with your palm (COMING) |
 
 ## Campaign ideas
 
@@ -46,11 +46,18 @@ demo), Owambe Rooms and Accident as showcases, and the four ways to build.
 - **Formats:** launch post, short demo videos, a "built in ten minutes" challenge.
 - **Close:** "Build on the money network for the internet."
 
-### 6. "Pay with your palm." (COMING, founder sign-off)
-Teaser only. The hand, the colour flash, "Coming soon".
-- **Lines:** "No phone, no card, no cash." "Your hand is already there." "Built for every hand, or
-  not at all."
-- **Never:** dates, campus names, "live", "no PIN".
+### 6. "Your @name. Proven by your palm." (COMING, founder sign-off)
+Teaser only. ZendID leads; Ziro is its first application. The palm seal lands on the sealed
+objects one by one: a receipt, a ticket, a ballot, a welcome card, a gym pass, a parcel. End on
+the live scan: "Verified · it's really @lea". "Coming soon".
+- **Lines:** "The internet, with people in it." "Prove it's you, without giving yourself away."
+  "A ticket knows who's holding it. ZendID knows whose it is." "Only @minji can cast @minji's
+  vote." "Built for every hand, or not at all."
+- **The Ziro cut (for merchants):** the hand, the colour flash, Paid. "Pay with your palm." "No
+  phone, no card, no cash." "Your phone is the till." "Ziro is ZendID at the counter."
+- **Never:** dates, campus names, partner names, "live", "no PIN", "one person, one account",
+  "your palm is your ID", "free for people" (unconfirmed). Never run next to palm-study
+  recruitment.
 
 ## Copy bank
 
@@ -69,6 +76,10 @@ Teaser only. The hand, the colour flash, "Coming soon".
 - Build on the money network for the internet.
 - Put a price on anything with a power switch.
 - Go make someone's day.
+- (ZendID, COMING) Your @name. Proven by your palm.
+- (ZendID, COMING) The internet, with people in it.
+- (ZendID, COMING) Prove it's you, without giving yourself away.
+- (ZendID, COMING) A ticket knows who's holding it. ZendID knows whose it is.
 - (Ziro, COMING) Pay with your palm.
 - (Ziro, COMING) Hold up your hand. That's the checkout.
 - (Ziro, COMING) The future of paying is in your hands.
@@ -91,6 +102,12 @@ Teaser only. The hand, the colour flash, "Coming soon".
 > Builders: sign-in, payments and a place in people's chats, included. Build the fun part.
 > developers.usezend.app
 
+> (ZendID, COMING) Your @name says who you are. Your palm proves it. Whoever asked learns it's
+> really you, never your palm or your money. ZendID, coming soon.
+
+> (ZendID, COMING) Bots take the tickets, the votes and the sign-ups. ZendID is how the internet
+> will know it's really you. Coming soon.
+
 > (Ziro, COMING) No phone. No card. No cash. Just your hand. Coming soon.
 
 ### Boilerplate
@@ -111,8 +128,8 @@ Teaser only. The hand, the colour flash, "Coming soon".
 > show in each person's own currency, so friends and families across borders never do the maths,
 > and sending between people is free. Zend is also open for anyone to build on. Developers create
 > apps that live inside Zend's chats and feed, take payments on any website, run automated accounts
-> that pay within limits people set, and connect devices that ask to be paid. Next: Ziro, paying in
-> person with your palm.
+> that pay within limits people set, and connect devices that ask to be paid. Next: ZendID, your
+> @name proven by your palm, starting with Ziro, paying in person with your palm.
 
 ### Calls to action
 
@@ -120,7 +137,8 @@ Teaser only. The hand, the colour flash, "Coming soon".
 |---|---|---|
 | Consumer | Open Zend | app.usezend.app |
 | Builder | Build on Zend → | developers.usezend.app |
-| Ziro | See Ziro → | usezend.app/ziro |
+| ZendID | See ZendID → | usezend.app/zendid |
+| Ziro (merchants) | See Ziro → | usezend.app/ziro |
 | Store buttons | Only when the listing is live | — |
 
 ## Approval flow
@@ -131,4 +149,4 @@ Teaser only. The hand, the colour flash, "Coming soon".
 | 2. Claims check | Marketing | Every claim is LIVE in `03-product-truth.md`, or labelled and approved. |
 | 3. Word check | Marketing | No banned words; amounts in the scene's currency; no hand-typed "instant". |
 | 4. Product sign-off | Product | Anything ROLLING OUT or COMING; any number. |
-| 5. Founder and legal sign-off | Founder, counsel | Ziro, identity, fees and money-safety claims, giveaways, anything for press. |
+| 5. Founder and legal sign-off | Founder, counsel | ZendID, Ziro, anything about palms or identity, fees and money-safety claims, giveaways, anything for press. |

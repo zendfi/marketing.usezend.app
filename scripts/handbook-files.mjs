@@ -9,7 +9,7 @@ const SITE = dirname(dirname(fileURLToPath(import.meta.url)));
 /**
  * Where the site lives, for links inside the AI files. Set HANDBOOK_URL to override. On Vercel it
  * comes from the project's production address automatically. Elsewhere links are relative
- * ("/md/ziro.md"), which still work once a file is opened from the site.
+ * ("/md/zendid.md"), which still work once a file is opened from the site.
  */
 const host = process.env.HANDBOOK_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
 export const SITE_URL = host.replace(/\/$/, "");

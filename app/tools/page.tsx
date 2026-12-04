@@ -81,7 +81,7 @@ export default function Tools() {
               </li>
             ))}
           </ul>
-          <h3>Ziro flash colours (sparingly)</h3>
+          <h3>ZendID and Ziro flash colours (sparingly)</h3>
           <ul className="palette-row">
             {FLASH.map((hex) => (
               <li key={hex}>

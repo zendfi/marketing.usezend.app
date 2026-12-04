@@ -25,6 +25,9 @@ From the live site and film. Use them as a tuning fork.
 - "the Moon. We haven't checked. We're confident."
 - "No new password to invent, and no long code to write down and hide in a drawer."
 - "Go make someone's day."
+- (ZendID) "Your @name says who you are. Your palm proves it."
+- (ZendID) "Prove it's you, without giving yourself away."
+- (ZendID) "The internet, with people in it."
 - (Ziro) "With Ziro you reach for nothing. Your hand is already there."
 
 ### Writing habits
@@ -59,9 +62,15 @@ KYC.
 | signing, authenticating | confirm it's you |
 | transaction failed | That didn't go through. Try again. |
 | KYC, identity verification (badge) | a check that you're a real person |
-| biometric template (Ziro) | a pattern of your palm, numbers, never a photo |
-| enclave (Ziro) | a sealed vault, sealed hardware nobody can open |
-| liveness detection (Ziro) | a flash of colour only a real hand can answer |
+| tag, Zend tag, handle, username | @name, "your @name" |
+| identity verification, authentication (ZendID) | prove it's really you, "it's really @them" |
+| 1:1 match, verification against a tag | "your palm only has to match you" |
+| attestation, verified claim (ZendID) | a yes: "they learn it's really you" |
+| biometric template (ZendID, Ziro) | a pattern of your palm, numbers, never a photo |
+| enclave (ZendID, Ziro) | a sealed vault, sealed hardware nobody can open |
+| liveness detection (ZendID, Ziro) | a flash of colour only a real hand can answer (say "on the front camera" when it's a step) |
+| rate limit, lockout (ZendID) | "checks pause and you're told" |
+| deduplication, sybil resistance, uniqueness | VISION only: "counted once", "later, once it's proven at scale" |
 
 ## Money in copy
 
@@ -85,19 +94,19 @@ world. Each has a city, a currency and a tint (hex codes in `07-visual-identity.
 
 | Person | City | Currency | Typical role |
 |---|---|---|---|
-| Léa | Lisbon | EUR | Sends to friends abroad; pays with her palm in Tokyo |
+| Léa | Lisbon | EUR | Sends to friends abroad; pays with her palm in Tokyo; the face of ZendID's live scan ("it's really @lea") |
 | Jonas | Berlin | EUR | Splits rent with Léa |
 | Kenji | Tokyo | JPY | Collects money links; runs a ramen shop |
 | Priya | London | GBP | Sends home to Mum |
 | Asha | London | GBP | Priya's sister, leaves the comments |
 | Mum | Mumbai | INR | Gets the food parcel money |
 | Rafa | São Paulo | BRL | Football bets with Kemi |
-| Minji | Seoul | KRW | |
+| Minji | Seoul | KRW | Casts her vote with ZendID ("Only @minji can cast @minji's vote") |
 | Ana | Manila | PHP | |
-| Amara | New York | USD | Buys the first round ("first round's on me 🍻") |
-| Nia | Houston | USD | |
+| Amara | New York | USD | Buys the first round ("first round's on me 🍻"); "Welcome, @amara" on the ZendID sign-up card |
+| Nia | Houston | USD | Her gym pass carries the ZendID seal |
 | Wanjiru | Nairobi | KES | Runs a market stall |
-| Kwame | Accra | GHS | |
+| Kwame | Accra | GHS | His parcel goes to the right @name |
 | Kemi | Lagos | NGN | Birthday dinner, "jollof was unreal 🍲" |
 | Jide | London | GBP | |
 | Yuri | the Moon | USD | Proves the point |

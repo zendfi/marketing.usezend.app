@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-/** Copies a text file from the site (e.g. /md/ziro.md) to the clipboard. */
+/** Copies a text file from the site (e.g. /md/zendid.md) to the clipboard. */
 export function CopyFile({ href, label, className = "pill pill-ink" }: { href: string; label: string; className?: string }) {
   const [state, setState] = useState<"idle" | "busy" | "done" | "fail">("idle");
   return (
