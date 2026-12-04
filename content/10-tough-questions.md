@@ -148,7 +148,8 @@ Tap "Wasn't me" on the notification and palm pay pauses at once while Zend looks
 *Don't promise refunds; the policy isn't final.*
 
 **What does it cost sellers?**
-A small Ziro fee per payment, nothing monthly. *Don't quote the rate until it's final.*
+0.1% of each payment, and nothing monthly. No card machine to buy or rent: any phone with Zend is
+the till.
 
 ## About building
 

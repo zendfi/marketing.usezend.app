@@ -54,7 +54,8 @@ Canteens, market traders, drivers, barbers, salons, delivery riders, tutors, pop
 - **Hook (COMING, Ziro):** "Your phone is the till. Customers pay with their palm."
 - **Lead with Ziro here, not ZendID.** Mention ZendID once, as what makes it work: "Ziro is
   ZendID at the counter."
-- **Careful:** no fee figures for Ziro yet. No "faster than cards" claims. Back-camera tills skip
+- **Fee:** say it plainly: "0.1% a payment, nothing monthly."
+- **Careful:** no "faster than cards" claims. Back-camera tills skip
   the colour flash and always ask for the PIN.
 
 ### 7. Online sellers and creators

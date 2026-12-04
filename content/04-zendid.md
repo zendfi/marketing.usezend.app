@@ -70,8 +70,9 @@ phone with Zend becomes a till. It's for every in-person payment, not only shops
 the market stall, the bus fare, the barber, the taxi, the food truck.
 
 1. **They type the amount.** On any phone with Zend, then turn it around to face you.
-2. **You show your palm.** About a hand's length from the screen. Type your @name first and your
-   palm only has to match you.
+2. **You show your palm.** About a hand's length from the screen. That's all it takes: the palm is
+   matched inside the vault, only at that moment, among people who turned on palm pay. Or type
+   your @name first and show both palms: each only has to match you, and the shop sees the @name.
 3. **On the front camera, the screen flashes colour.** A quick burst of light only a living hand
    can answer.
 4. **Paid.** The money lands in their Zend. You get a notification with a "Wasn't me" button.
@@ -79,7 +80,8 @@ the market stall, the bus fare, the barber, the taxi, the food truck.
 For a bigger amount, without the flash (back camera), or when something looks unusual, it asks
 for a 4-digit Ziro PIN on a number pad that shuffles every time.
 
-Seller lines: "Your phone is the till." "Money lands in your Zend." "One small Ziro fee."
+Seller lines: "Your phone is the till." "Money lands in your Zend." "One small Ziro fee: 0.1% a
+payment, nothing monthly."
 Customer lines: "Leave your phone behind." "Your palm travels with you."
 
 ## What's true today
@@ -106,6 +108,7 @@ Team only. This is why both are COMING, not LIVE.
 | "No one can search by palm." | OK. There's no lookup; a check always starts from the @name the person gives. |
 | "Someone else's palm gets nowhere." | OK. The numbers ("three times", "half an hour") appear only on usezend.app/zendid. Don't add them elsewhere; if product changes them, update that page too. |
 | "Pay with your palm." "No phone, no card, no cash." "Any phone becomes a till." | OK. |
+| "0.1% a payment, nothing monthly." | OK for businesses. Ziro is for businesses, so its fee is public. There's no minimum fee today; if product adds one, update the line. |
 | "Photos never leave your phone." | OK. |
 | "The screen flashes colour" | Say "on the front camera" wherever it's described as a step. Back-camera tills skip it and always ask for the PIN. |
 | "Built for every hand, or not at all." | OK. It's the release rule. |

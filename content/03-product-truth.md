@@ -128,7 +128,7 @@ an app is publicly reachable before featuring it.
 | People sending to people | Nothing | "Free between people." |
 | People cashing out to a bank | A fee depending on the bank and country (about 1% to Nigerian banks) | "Cashing out to a bank has a small fee." Never "no fees, ever". |
 | Builders | No platform fee **today**. Zend covers network costs for apps up to a monthly budget per tier. | "Free to start." Never "free", "free forever", "no fees for developers" or "unlimited": builder pricing is coming (see below). |
-| Ziro sellers (COMING) | A small Ziro fee per payment (planned 0.1%) | "One small Ziro fee." Don't quote the rate until it's final. |
+| Ziro sellers (COMING) | A Ziro fee of **0.1%** per payment. Nothing monthly. | "0.1% a payment, nothing monthly." OK in anything aimed at businesses. A minimum fee per payment is still an open decision (none today); if one is added, the line changes. |
 | People using ZendID (COMING) | Not decided | Nothing. "Free for people" needs founder sign-off. |
 | Apps using ZendID (COMING) | Not decided | Nothing. Part of builder pricing, still being decided. |
 
