@@ -51,12 +51,13 @@ That a real person, not an automated account, completed a short live selfie chec
 It doesn't confirm their name. Zend doesn't keep the selfie.
 
 **Does the check mark mean one person has only one account?**
-Not today. It means a real person is behind the account. *Don't connect it to ZendID or the
-"counted once" vision in public.*
+No. It means a real person is behind the account. *Don't connect it to ZendID or to any idea of
+uniqueness, in public or in decks.*
 
 **Is the check mark the same as ZendID?**
-No. The check mark is live and shows a real person is behind an account. ZendID is coming soon,
-and lets you prove a specific @name is really you, with your palm.
+No. The check mark shows a real person is behind an account. ZendID is your identity on Zend: you
+set it up once, starting with a selfie check that you're a real person, then your palms and a
+ZendID PIN, so you can pay at shops with your palm.
 
 **How many people use Zend?**
 We haven't shared numbers yet.
@@ -68,40 +69,47 @@ for people and the apps they use.
 ## About ZendID
 
 **What is ZendID?**
-A way to prove you are who you say you are, with nothing to carry. You give your @name, your palm
-proves it's yours, and whoever asked learns it's really you. It's coming soon. Its first use is
-Ziro, paying with your palm at the counter.
+Your identity on Zend, set up once in the Zend app. It lets you pay with your palm and show you're
+a real person, without handing over who you are. At shops, it's called Ziro.
 
 **Can I use it now?**
-Not yet. ZendID is coming soon. *Don't give dates, partners or places.*
+Yes. Set it up in the Zend app (Settings → ZendID); it takes about two minutes. Paying at shops
+with Ziro is rolling out. Using it on your own phone and in other apps is coming soon. *Don't give
+dates, partners or places.*
+
+**How do I set it up?**
+Once, in about two minutes: a quick selfie check that you're a real person, then your palms, then
+a 4-digit ZendID PIN, then your limits. After that, either palm works.
 
 **What do apps learn about me?**
-Your @name and that it's really you. Never your palm, your balance or your money.
+When apps can use ZendID (coming soon), they get a yes and a code that only works for that app, so
+two apps can't compare notes about you. Never your palm, your name (unless you choose to share
+it), your balance or your money.
 
 **Can an app or a shop check my palm without asking me?**
-No. Nothing checks your palm unless you say yes, right then. Off means off.
+No. Every check needs you, right then: you hold up your palm. Turn ZendID off and your palm
+details are destroyed.
 
 **Can someone look me up by my palm?**
-No. No one can search by palm. A check always starts with the @name you give, and your palm
-confirms it.
+No. Nobody can search for you by palm. Every check needs you there, holding up your palm, right
+then.
 
-**My @name is public. Can someone else use it?**
-Your @name is how people find you, so it isn't a secret. It doesn't help anyone else, because
-their palm has to match yours. If someone else's palm keeps failing your @name, checks pause and
-you're told.
+**Why did ZendID stop using @names?**
+An @name is public, so anyone could type one and aim checks at that one person. Now your palm finds
+you, and at shops your ZendID PIN confirms it's you. You still use @names to send money on Zend.
 
-**Why do I give my @name first?**
-It tells ZendID who to check, so your palm only has to match you, not everyone on Zend. That's
-more accurate, and the answer is useful: the other side knows it's really you, not just that
-someone is there.
+**Why do I need a PIN at shops?**
+Your palm finds you; your ZendID PIN says yes. Three wrong PINs pause ZendID. On your own phone
+(coming soon), small amounts won't need the PIN, because your phone is the second thing a stranger
+would need.
 
 **Is ZendID an ID card? Does it replace my passport?**
-No. ZendID proves your @name is really you. It isn't a government identity and doesn't ask for
-your documents.
+No. ZendID isn't a government identity and doesn't replace one. Soon it'll be able to say your ID
+was checked, sharing only what you choose, like your country or that you're over 18.
 
 **Does ZendID mean one person can only have one account?**
-Not today. Once palm matching is proven at scale, ZendID may also be able to say a person hasn't
-been counted twice. Not before. *Founder and press only; never as a feature.*
+No. ZendID doesn't say that, and we don't promise it. *Never discuss uniqueness as a feature or as
+something for later.*
 
 **Is ZendID free?**
 We haven't set pricing yet.
@@ -109,47 +117,46 @@ We haven't set pricing yet.
 signs it off.*
 
 **Do I need a special camera?**
-Any phone with Zend. On the front camera the screen flashes colour on your palm as an extra check.
-Without the flash, you'll always be asked for your PIN.
+No. At a shop, the till is any phone, or a browser: the shop points its camera at your hand or
+turns the screen to you. On your own phone (coming soon), you'll hold one palm to your camera.
 
 ## About Ziro
 
 **How is Ziro related to ZendID?**
-Ziro is ZendID at the counter. Hold up your hand and it's paid from your Zend. Type your @name
-first and your palm only has to match you.
+Ziro is ZendID at the counter: paying at shops. Hold up either palm, enter your ZendID PIN, and
+it's paid from your Zend.
 
 **Can I pay with my palm now?**
-Not yet. Ziro is coming soon, starting small. It won't take real payments until it works equally
-well for everyone.
+Yes, at shops that take Ziro. It's rolling out, so not every shop has it yet. Set up ZendID first
+in the Zend app (Settings → ZendID).
 
 **Do you store a photo of my palm?**
-No. The phone turns your palm's lines into a pattern of numbers. The photo never leaves the phone.
-The pattern is locked and only read inside sealed hardware.
+No. Pictures of your palm are only read on your phone or inside Zend's sealed matching system, and
+never kept.
 
 **Couldn't someone use a photo of my hand?**
-On the front camera, the screen flashes colours on your palm that change every time. A real,
-living hand reflects them in a way a photo, a screen or a recording can't fake in time. Without
-the flash (on the back camera), and for bigger payments, Ziro asks for your PIN too.
+Your palm is checked live, when you hold it up. At a shop it never pays on its own: you also enter
+your ZendID PIN, and three wrong PINs pause ZendID.
 
 **What if someone looks like me?**
-When there's any doubt, Ziro asks for your PIN. You set your own limits, and Ziro won't switch on
-until it clears a strict bar for telling people apart, for every skin tone.
+A palm alone never pays at a shop; your ZendID PIN has to say yes too. You set the most per payment
+and per day, and nobody else can raise them.
 
 **Can Zend track me with my palm?**
-No. Your palm is checked only when you hold it up and say yes: to pay with Ziro, or to prove your
-@name with ZendID. No one can search by palm, and apps never see it.
-*Don't discuss "counted once" or other VISION uses in public. See `04-zendid.md`.*
+No. Your palm is checked only when you hold it up: to pay at a shop, or (coming soon) to confirm
+it's you on your own phone. No one can search for you by palm, and apps never see it.
+*Don't discuss uniqueness or any other unannounced use. See `04-zendid.md`.*
 
 **Will you sell my palm data?**
-Never. And if you turn off palm pay, your palm pattern is destroyed.
+Never. And if you turn off ZendID, your palm details are destroyed.
 
 **What if a payment wasn't me?**
-Tap "Wasn't me" on the notification and palm pay pauses at once while Zend looks into it.
-*Don't promise refunds; the policy isn't final.*
+Tap "Not you? Tap to tell us." on the payment notification. ZendID pauses at once while Zend looks
+into it. *Don't promise refunds; the policy isn't final.*
 
-**What does it cost sellers?**
-0.1% of each payment, and nothing monthly. No card machine to buy or rent: any phone with Zend is
-the till.
+**What does it cost shops?**
+One small Ziro fee per payment, and nothing monthly. The current rate is on the Ziro merchant page.
+No card machine to buy or rent: any phone is the till, and a browser works too.
 
 ## About building
 

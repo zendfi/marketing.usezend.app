@@ -13,7 +13,7 @@ Every post, ad or story belongs to one pillar. Aim for a mix across a month.
 | **Moments** | The human side of money | The birthday dinner, the rent split, the food parcel |
 | **Works in…** | Money in places money doesn't usually go | A link, an inbox, a scrap of paper, a game, the Moon |
 | **Built on Zend** | Apps, agents and devices on the network | A game nobody can rig, a washing machine that charges itself |
-| **The future** | Where it's heading | ZendID: your @name, proven by your palm, and Ziro, paying with your palm (COMING) |
+| **The future** | Where it's heading | ZendID and Ziro: pay at shops with your palm (LIVE, rolling out); your own phone and other apps (COMING) |
 
 ## Campaign ideas
 
@@ -46,18 +46,22 @@ demo), Owambe Rooms and Accident as showcases, and the four ways to build.
 - **Formats:** launch post, short demo videos, a "built in ten minutes" challenge.
 - **Close:** "Build on the money network for the internet."
 
-### 6. "Your @name. Proven by your palm." (COMING, founder sign-off)
-Teaser only. ZendID leads; Ziro is its first application. The palm seal lands on the sealed
-objects one by one: a receipt, a ticket, a ballot, a welcome card, a gym pass, a parcel. End on
-the live scan: "Verified · it's really @lea". "Coming soon".
-- **Lines:** "The internet, with people in it." "Prove it's you, without giving yourself away."
-  "A ticket knows who's holding it. ZendID knows whose it is." "Only @minji can cast @minji's
-  vote." "Built for every hand, or not at all."
-- **The Ziro cut (for merchants):** the hand, the colour flash, Paid. "Pay with your palm." "No
-  phone, no card, no cash." "Your phone is the till." "Ziro is ZendID at the counter."
-- **Never:** dates, campus names, partner names, "live", "no PIN", "one person, one account",
-  "your palm is your ID", "free for people" (unconfirmed). Never run next to palm-study
-  recruitment.
+### 6. "Leave the cards at home." (LIVE at shops that take Ziro, founder sign-off)
+ZendID leads; Ziro is how you use it at shops. Open on a pocket being emptied: cards, cash, phone,
+left on a table by the door. Cut to the counter: an amount, a hand held up, the till greeting her
+by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal lands on the receipt. End: "Leave the cards at home."
+- **Lines:** "Your palm finds you. Your PIN says yes." "Set it up once." "Show it's really you,
+  without giving yourself away." "The internet, with people in it." "Built for every hand, or not
+  at all."
+- **The Ziro cut (for shops):** the hand, the PIN pad, Paid. "Pay with your palm." "No phone, no
+  card, no cash." "Your phone is the till." "Ziro is ZendID at the counter."
+- **The coming-soon cut:** the sealed objects (a concert ticket, a gym pass, an app's "Continue
+  with ZendID" card), labelled "coming soon". "A ticket knows who's holding it. ZendID knows it's
+  really you."
+- **Always:** "at shops that take Ziro" while it's rolling out.
+- **Never:** dates, campus, shop or partner names, the retired lines in `06-voice-and-language.md`,
+  "no PIN" at shops, uniqueness in any form, "your palm is your ID", "free for people"
+  (unconfirmed). Never run next to palm-study recruitment.
 
 ## Copy bank
 
@@ -76,13 +80,14 @@ the live scan: "Verified · it's really @lea". "Coming soon".
 - Build on the money network for the internet.
 - Put a price on anything with a power switch.
 - Go make someone's day.
-- (ZendID, COMING) Your @name. Proven by your palm.
-- (ZendID, COMING) The internet, with people in it.
-- (ZendID, COMING) Prove it's you, without giving yourself away.
-- (ZendID, COMING) A ticket knows who's holding it. ZendID knows whose it is.
-- (Ziro, COMING) Pay with your palm.
-- (Ziro, COMING) Hold up your hand. That's the checkout.
-- (Ziro, COMING) The future of paying is in your hands.
+- (ZendID, LIVE) Leave the cards at home.
+- (ZendID, LIVE) Your palm finds you. Your PIN says yes.
+- (ZendID, LIVE) The internet, with people in it.
+- (ZendID, LIVE) Show it's really you, without giving yourself away.
+- (ZendID, COMING) A ticket knows who's holding it. ZendID knows it's really you.
+- (Ziro, LIVE) Pay with your palm.
+- (Ziro, LIVE) Either palm. Your PIN. Paid.
+- (Ziro, LIVE) The future of paying is in your hands.
 
 ### Short posts
 
@@ -102,13 +107,13 @@ the live scan: "Verified · it's really @lea". "Coming soon".
 > Builders: sign-in, payments and a place in people's chats, included. Build the fun part.
 > developers.usezend.app
 
-> (ZendID, COMING) Your @name says who you are. Your palm proves it. Whoever asked learns it's
-> really you, never your palm or your money. ZendID, coming soon.
+> (ZendID, LIVE) Set up ZendID once. At the shop, hold up either palm and enter your PIN. Leave
+> the cards at home.
 
-> (ZendID, COMING) Bots take the tickets, the votes and the sign-ups. ZendID is how the internet
-> will know it's really you. Coming soon.
+> (ZendID, COMING) Bots take the tickets and the sign-ups. Soon, apps can ask ZendID if it's
+> really you, and get a yes. Never your palm, your balance or your money.
 
-> (Ziro, COMING) No phone. No card. No cash. Just your hand. Coming soon.
+> (Ziro, LIVE) No phone. No card. No cash. Just your hand, at shops that take Ziro.
 
 ### Boilerplate
 
@@ -128,8 +133,8 @@ the live scan: "Verified · it's really @lea". "Coming soon".
 > show in each person's own currency, so friends and families across borders never do the maths,
 > and sending between people is free. Zend is also open for anyone to build on. Developers create
 > apps that live inside Zend's chats and feed, take payments on any website, run automated accounts
-> that pay within limits people set, and connect devices that ask to be paid. Next: ZendID, your
-> @name proven by your palm, starting with Ziro, paying in person with your palm.
+> that pay within limits people set, and connect devices that ask to be paid. And with ZendID,
+> set up once, people pay at shops with their palm (Ziro).
 
 ### Calls to action
 

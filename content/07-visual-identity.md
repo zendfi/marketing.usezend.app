@@ -34,11 +34,11 @@ Léa `#F4B740` · Jonas `#8DBDEB` · Kenji `#93CBA0` · Priya `#F2A08B` · Asha 
 Mum `#F3D1B0` · Rafa `#9ED9CC` · Minji `#F5C3D2` · Ana `#F3D46A` · Amara `#E8B98A` ·
 Wanjiru `#B8DB91` · Kwame `#EBA3A3` · Kemi `#A9C4F5` · Jide `#F0B58C` · Nia `#D7B4F3` · Yuri `#93D3E8`
 
-### ZendID and Ziro's flash colours
+### ZendID colours
 
-ZendID and Ziro add the six colours the screen flashes on a palm. Use them sparingly: an
-underline, a soft glow, paint chips, the palm seal's rim, the flash itself. Never as backgrounds
-or body text.
+ZendID and Ziro add six colours of their own. Use them sparingly: an underline, a soft glow, paint
+chips, the palm seal's rim. Never as backgrounds or body text, and never as light flashing on a
+hand: the till doesn't flash, so don't show it.
 
 `#FFFFFF` · `#FF3D7F` · `#22D3EE` · `#B6F03C` · `#FFB020` · `#8B5CF6`
 
@@ -49,7 +49,7 @@ is Signal.
 
 - **Geist**, Light to Bold. Tight tracking on headlines (about −0.05em at display sizes).
 - Headlines: SemiBold, very large, short. A soft second line in Light is a signature: "Cash that
-  works / *anywhere.*", "Your @name. / *Proven by your palm.*", "Pay with / *your palm.*"
+  works / *anywhere.*", "Leave the cards / *at home.*", "Pay with / *your palm.*"
 - Body: Regular, Muted colour, generous line height.
 - Figures: tabular numbers for amounts.
 - Monospace only for receipts and codes (`7KQ·M3TX·9PZR·WD4H`).
@@ -76,11 +76,11 @@ Signature objects:
 | The letter | "Léa sent you €20 on Zend", an envelope, an "Open Zend" button. |
 | The paper code | Lined yellow paper, tape, "for whoever finds this ♡". |
 | The receipt | Mono type, torn edge. For bank statements (the past) or a seller's day (Ziro). |
-| The palm seal (ZendID) | ZendID's own object. A round stamp with palm lines in the middle and "IT'S REALLY @NAME ✦ ZENDID" around the rim, in the flash colours. It lands like a stamp. |
-| The live scan (ZendID) | A drawn hand lit in turn by the flash colours, its lines traced, the seal landing, then "Verified · it's really @lea". A 7-second loop; at rest it shows the finished, verified state. |
-| Sealed objects (ZendID) | Real things that should only work for one person, each with the seal stamped on: a till receipt (Ziro), a concert ticket, a ballot ("Only @minji can cast @minji's vote"), an app's welcome card ("Welcome, @amara"), a gym pass (@nia), a parcel label (@kwame). Show them as a loose grid of objects, not cards. |
-| The hand (ZendID, Ziro) | A drawn open palm with its lines traced in white and orange points. Many skin tones. |
-| The till (Ziro) | A tilted phone: amount, palm, colour flash (front camera), Paid. |
+| The palm seal (ZendID) | ZendID's own object. A round stamp with palm lines in the middle and "IT'S REALLY YOU ✦ ZENDID" around the rim, in the ZendID colours. It lands like a stamp. |
+| The till moment (Ziro) | A drawn hand held up to a phone, its lines traced, the PIN pad, the seal landing, then "Paid · Thanks, Léa". A 7-second loop; at rest it shows the finished, paid state. |
+| Sealed objects (ZendID) | Real things that should only work for the person holding them, each with the seal stamped on: a till receipt (Ziro), a concert ticket (Minji), an app's "Continue with ZendID" card (Amara), a gym pass (Nia). Everything but the receipt is COMING; label it. Show them as a loose grid of objects, not cards. |
+| The hand (ZendID, Ziro) | A drawn open palm with its lines traced in white and orange points. Either hand, many skin tones. |
+| The till (Ziro) | A tilted phone: amount, palm, a first-name greeting, PIN pad, "Paid · Thanks, Léa". Show it facing the customer or pointed at the hand; either is right. |
 
 Never: stock photos of people on phones, glowing circuit lines, coins, currency piles, dark
 "crypto" aesthetics, neon, fintech blue, maps with flight arcs, padlocks and shields, scan grids

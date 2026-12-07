@@ -79,28 +79,30 @@ Status: **LIVE** in production (confirmed by the founder, 1 December 2026).
 | What it is | What it isn't (yet) |
 |---|---|
 | A short live selfie check that shows a real person, not an automated account, controls the account. A check mark appears next to their name. | **Not** an identity check. It says nothing about the person's real name. |
-| Valid for 24 months. Hidden again if the person changes their name, @name, photo or bio, until they check again. | **Not** one person, one account. Today one person could pass the check on more than one account. |
+| Valid for 24 months. Hidden again if the person changes their name, @name, photo or bio, until they check again. | **Not** a promise that each person has only one account. One person could pass the check on more than one account. |
 | Apps built on Zend can see whether a person passed it (yes or no, nothing else), if the person shared their profile with the app. | Zend doesn't keep the selfie. |
 
 Say: "Verified real person." "A check mark means a real person, not an automated account."
-Don't say: "verified identity", "KYC", "one person, one account", "unique human" (that's the
-VISION in `04-zendid.md`, not today's check).
+Don't say: "verified identity", "KYC", "one person, one account", "unique human". Uniqueness isn't
+offered by the check or by ZendID. Setting up ZendID starts with a selfie check like this one.
 
 The second level, "ID verified" through a banking partner, is COMING and not built.
 
 ### ZendID and Ziro
 
-Status: **COMING**. Nobody can prove their @name or pay with their palm yet. Public copy says
-"coming soon" (usezend.app/zendid and usezend.app/ziro). Full rules in `04-zendid.md`.
+Updated **6 December 2026** from `zendid-truth-2026-12.md`, the source of truth for ZendID and Ziro.
+Full rules in `04-zendid.md`.
 
 | Piece | Status | What you can say | Numbers and rules |
 |---|---|---|---|
-| **ZendID**: you give your @name, your palm proves it | COMING | "Your @name. Proven by your palm." "They learn it's really you. Never your palm, your balance or your money." | Nothing checks a palm without the person's yes, right then. There's no search by palm: a check always starts from the @name the person gives. |
-| **Ziro**: palm pay at the counter, ZendID's first application | COMING (built, not open to real customers) | "Pay with your palm." "Any phone becomes a till." "Money lands in your Zend." | Pilot planned on one university campus. Every payment asks for a 4-digit Ziro PIN until the palm model clears its bar; amounts capped very low. |
-| The @name check at the till | COMING (built in Ziro's latest code, not released) | "Type your @name first and your palm only has to match you." | Needs the front-camera colour flash. Still asks for the PIN until its accuracy report clears. Repeated wrong palms pause checks with that @name and tell the owner. |
-| The colour flash | COMING | "On the front camera, the screen flashes colour on your palm." | Front camera only. Back-camera tills skip it and always ask for the PIN. Always say "on the front camera" when it's described as a step. |
-| ZendID for apps, gates, ballots and doors | COMING (designed, not built) | "What ZendID is built for." | Never imply it runs anywhere today. No partner names. |
-| Counted once ("one person, one account") | VISION | Decks and founder talks only, as "later, once it's proven at scale". | The spec allows this claim only after its own accuracy report passes. |
+| **ZendID**: your identity on Zend, set up once | LIVE | "Set it up once, in about two minutes." "Pay with your palm and show you're a real person, without handing over who you are." | In the Zend app, Settings → ZendID: a selfie check, then each palm, then a 4-digit ZendID PIN, then your limits. After that, either palm works. |
+| "You're a real person" | LIVE | "Show you're a real person." | The selfie check. |
+| **Ziro**: paying at shops, ZendID at the counter | LIVE, rolling out | "Pay with your palm." "Leave the cards at home." "Any phone is a till." "Money lands in your Zend." | The shop types the amount; you hold up either palm (the shop points its camera at your hand or turns the screen to you); the till may greet you by first name; you enter your ZendID PIN. Every shop payment asks for the PIN. A browser works as a till too. Say "at shops that take Ziro"; no shop, campus or city names without product sign-off. |
+| Limits and pauses | LIVE | "You set the most per payment and per day. Nobody else can raise them." "'Wasn't me' pauses ZendID at once." | Three wrong PINs pause ZendID too. Turning ZendID off destroys your palm details. |
+| Your palm on your own phone | COMING | "Soon: hold one palm to your phone to pay a shop's code or confirm it's you in another app." | No PIN for small amounts, because the phone is the second thing a stranger would need. |
+| "Continue with ZendID" for apps | COMING | "Apps get a yes. Never your palm, your balance or your money." | Apps get a yes and a code that only works for that app, so two apps can't compare notes. Test mode first, live mode after review. No partner names. |
+| "Your ID was checked" | COMING | "Share only what you choose, like your country or that you're over 18." | Never as "verified identity". |
+| Accuracy | None published | Nothing. | No accuracy number until one comes from a real, published test. |
 
 ## The builder platform
 
@@ -128,8 +130,8 @@ an app is publicly reachable before featuring it.
 | People sending to people | Nothing | "Free between people." |
 | People cashing out to a bank | A fee depending on the bank and country (about 1% to Nigerian banks) | "Cashing out to a bank has a small fee." Never "no fees, ever". |
 | Builders | No platform fee **today**. Zend covers network costs for apps up to a monthly budget per tier. | "Free to start." Never "free", "free forever", "no fees for developers" or "unlimited": builder pricing is coming (see below). |
-| Ziro sellers (COMING) | A Ziro fee of **0.1%** per payment. Nothing monthly. | "0.1% a payment, nothing monthly." OK in anything aimed at businesses. A minimum fee per payment is still an open decision (none today); if one is added, the line changes. |
-| People using ZendID (COMING) | Not decided | Nothing. "Free for people" needs founder sign-off. |
+| Ziro shops (LIVE, rolling out) | One small Ziro fee per payment. Nothing monthly. | "One small Ziro fee a payment, nothing monthly." OK in anything aimed at businesses. Quote the rate only from the Ziro merchant page, which has the current one. |
+| People using ZendID | Not decided | Nothing. "Free for people" needs founder sign-off. |
 | Apps using ZendID (COMING) | Not decided | Nothing. Part of builder pricing, still being decided. |
 
 ### How Zend makes money (team only)
@@ -165,18 +167,20 @@ copy (see `06-voice-and-language.md`). If a journalist asks, the approved answer
 | Any user, download, volume or country count | We haven't published any. |
 | "Available on Google Play / the App Store" | Not until the listings are live. |
 | "Encrypted chats" | Chats aren't end-to-end encrypted. |
-| "No fees, ever" / "completely free" | Cashing out costs something, and Ziro will charge sellers. |
+| "No fees, ever" / "completely free" | Cashing out costs something, and Ziro charges shops. |
 | "Cash out anywhere" / "in any currency" | Four bank currencies today. |
 | "Earn interest", "yield", "savings account" | No interest product. Savings goals are off. |
 | "Bank", "bank account", "card" | Zend isn't a bank and has no card. |
 | "Open protocol", "permissionless", "decentralised" | Zend runs the platform, review and limits. |
-| "Verified identity", "one person, one account", "unique human" for the check mark | Today it means "real person", nothing more. One-person-one-account is the VISION. |
+| "Verified identity", "one person, one account", "unique human" for the check mark | It means "real person", nothing more. Uniqueness isn't offered. |
 | "Free for developers forever" | Builder pricing is still being decided. |
-| "Ziro is live", "ZendID is live", "pay with your palm today", "available now", a launch date | Both are COMING. |
-| "Your palm is your ID", "replaces your passport", "verified identity" for ZendID | ZendID proves your @name. It isn't a government identity. |
-| "Unique person", "counted once", "one person, one account", "one real person, one Zend" in public | VISION, with legal blockers. Decks and founder talks only. See `04-zendid.md`. |
-| "ZendID knows who you are", or any check without the person's yes | Nothing checks a palm unless the person says yes, right then. |
-| "No PIN needed" | Every Ziro payment asks for the PIN until the palm model clears its bar. |
+| "Pay with your palm anywhere", "Continue with ZendID is live", a launch date for anything COMING | Ziro is LIVE but rolling out: say "at shops that take Ziro". The own-phone check, apps and the ID check are COMING. |
+| Any line from the retired ZendID list | Retired on 6 December 2026. The list is in `06-voice-and-language.md` and `zendid-truth-2026-12.md`. |
+| "Your palm is your ID", "replaces your passport", "verified identity" for ZendID | ZendID isn't a government identity. "Your ID was checked" is COMING and shares only what the person chooses. |
+| "Unique person", "one person, one account", "one real person, one Zend", in any form | Not offered. Don't promise it, not even as "later". |
+| "ZendID knows who you are", or any check without the person there | Nothing checks a palm unless the person holds it up, right then. |
+| "No PIN needed" | At shops, every Ziro payment asks for the ZendID PIN. "No PIN for small amounts" is only for the own-phone check, labelled COMING. |
+| Any accuracy number | None published from a real test yet. |
 | "Free for people" (ZendID) | Not confirmed. Founder sign-off first. |
 | "Safer than cards", "unhackable", "impossible to fake" | Untestable and untrue as absolutes. |
 | "Zend can't touch your money" / "Zend never holds your money" | True by design, but a regulatory claim. Legal sign-off first. "Money moves only when you confirm it" is fine. |
