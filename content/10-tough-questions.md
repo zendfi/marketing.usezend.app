@@ -133,8 +133,7 @@ first in the Zend app (Settings → ZendID). At the till, hold up either palm an
 PIN.
 
 **Can I pay from my own phone?**
-Yes, in early access, at shops that take Ziro. Scan the till's code with Zend ("Or pay from your
-phone: scan this with Zend"), check the shop and the amount, tap "Pay with your palm" and hold one
+Yes, in early access, at shops that take Ziro. Tap "Your phone" on the till and scan its code with Zend, check the shop and the amount, tap "Pay with your palm" and hold one
 palm to your phone's camera. For now, you then enter your ZendID PIN. The till turns to Paid by
 itself. If you set up ZendID before 8 December, the app asks you to "Scan your palms again" once
 first.

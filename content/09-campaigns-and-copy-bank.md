@@ -56,8 +56,8 @@ by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal l
 - **The Ziro cut (for shops):** the hand, the PIN pad, Paid. "Pay with your palm." "Either palm.
   Your PIN. Paid." "No phone, no card, no cash." "Your phone is the till." "Ziro is ZendID at the
   counter."
-- **The own-phone cut (EARLY ACCESS):** the till shows its code, "Or pay from your phone: scan
-  this with Zend". A customer scans it, sees the shop and the amount, taps "Pay with your palm",
+- **The own-phone cut (EARLY ACCESS):** the customer taps "Your phone" on the till and it shows its code,
+  "Scan this with Zend on your phone". A customer scans it, sees the shop and the amount, taps "Pay with your palm",
   holds one palm to her phone, enters her ZendID PIN, and the till turns to Paid by itself. "At the
   till, hold up your palm. Or scan the till's code and use your palm on your phone." "Pay from your
   phone with one palm."

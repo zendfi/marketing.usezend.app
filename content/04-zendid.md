@@ -117,7 +117,7 @@ access" and "at shops that take Ziro"; never "coming soon".
 Status: **EARLY ACCESS.** The customer pays the shop from their own phone instead of holding a
 palm up to the till.
 
-1. **The till shows a code**: "Or pay from your phone: scan this with Zend".
+1. **The till shows a code**: the customer taps "Your phone" on the till, which shows a code and "Scan this with Zend on your phone".
 2. **You scan it in Zend** and see the shop and the amount.
 3. **You tap "Pay with your palm"** and hold one palm to your phone's camera, front or back.
 4. **You enter your ZendID PIN on your phone.** For now, every payment asks for it.

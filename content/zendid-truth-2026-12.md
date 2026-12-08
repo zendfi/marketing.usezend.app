@@ -84,7 +84,7 @@ most per payment and per day; nobody else can raise them. "Wasn't me" on any pay
 ZendID at once. Three wrong PINs pause it too. Turning ZendID off destroys your palm details.
 
 ## Paying a shop from your own phone (EARLY ACCESS)
-1. The till shows a code: "Or pay from your phone: scan this with Zend".
+1. The customer taps "Your phone" on the till, which shows a code: "Scan this with Zend on your phone".
 2. You scan it in the Zend app and see the shop and the amount.
 3. You tap "Pay with your palm" and hold one palm to your phone's camera (front or back).
 4. For now, you then enter your ZendID PIN on your phone.
