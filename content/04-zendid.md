@@ -57,7 +57,7 @@ Only when you say yes, right then.
 | What it says | Status |
 |---|---|
 | **You're a real person** (the selfie check). | LIVE |
-| **It's really you, right now** (your palm, checked live, then your ZendID PIN). | EARLY ACCESS, at the till and when you pay a shop from your own phone. |
+| **It's really you** (your palm, then your ZendID PIN). | EARLY ACCESS, at the till and when you pay a shop from your own phone. |
 | **Your ID was checked**, sharing only what you choose (for example your country, or that you're over 18). | COMING |
 
 Apps get a yes and a code that only works for that app, so two apps can't compare notes about you.
@@ -90,7 +90,7 @@ Use these to explain the hard part. Each has an approved line and the plain trut
 | Idea | Approved line | What's really happening |
 |---|---|---|
 | Read, never kept | "Your palm is read, never kept." | Pictures of your palm are only read on your phone or inside Zend's sealed matching system, and never kept. |
-| Checked live | "It's really you, right now." | Your palm is checked live, at the moment you hold it up. Nothing runs in the background. |
+| Only when you hold it up | "Nothing checks your palm unless you hold it up." | Your palm is only read at the moment you hold it up to pay. Nothing runs in the background. There's no separate check that the hand is live; the ZendID PIN is what stops a copy of a palm. |
 | Your palm, then your PIN | "Your palm finds you. Your PIN says yes." | At a shop the till finds you from your palm, may greet you by first name, then asks for your ZendID PIN. On your own phone you also enter your ZendID PIN, for now. A palm alone never pays. |
 | A sealed system | "Matching happens somewhere nobody can open." | Palm details are locked and only unlocked inside Zend's sealed matching system, whose code is checked before it may run. |
 | Wrong guesses get nowhere | "Three wrong PINs and it pauses." | Three wrong ZendID PINs pause ZendID. "Wasn't me" on any payment pauses it at once. |

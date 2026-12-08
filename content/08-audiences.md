@@ -80,7 +80,7 @@ Build web apps, games and tools.
 - **Wants:** users, payments and identity without building them.
 - **Hook:** "Build on the money network for the internet. People, money and reach, included."
 - **Show:** Coin Flip in ten minutes; Owambe Rooms with no realtime server.
-- **Hook (COMING, ZendID):** "Soon: Continue with ZendID. Know it's really them, right now."
+- **Hook (COMING, ZendID):** "Soon: Continue with ZendID. Know it's really them."
   Never take sign-ups or promise access.
 
 ### 9. AI and agent builders

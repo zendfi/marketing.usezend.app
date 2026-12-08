@@ -36,6 +36,9 @@ product sign-off.
 - "1 in 100,000" or any accuracy number we haven't published from a real test.
 - "Photos of your palm never leave your phone" (they don't stay on it). Say instead: pictures of
   your palm are only read on your phone or inside Zend's sealed matching system, and never kept.
+- "Your palm is checked live", "it's really you, right now", or any claim that ZendID checks the
+  hand is live. There's no live-hand check at the till or on your own phone yet; the ZendID PIN is
+  what stops a copy of a palm.
 - "No PIN" as something you can do today. Every payment, at the till and on your own phone, asks
   for the ZendID PIN for now. "No PIN for small amounts" is COMING, on your own phone only.
 - A Ziro fee percentage. Say "one small Ziro fee a payment, nothing monthly", and send shops to
@@ -58,7 +61,7 @@ on your phone or inside Zend's sealed matching system, and never kept.
 
 What ZendID can say about you, only when you say yes:
 - **You're a real person** (the selfie check). LIVE.
-- **It's really you, right now** (your palm, checked live, then your ZendID PIN). EARLY ACCESS, at
+- **It's really you** (your palm, then your ZendID PIN). EARLY ACCESS, at
   the till and on your own phone when you pay a shop.
 - **Your ID was checked**, sharing only what you choose (for example country, over 18). COMING.
 

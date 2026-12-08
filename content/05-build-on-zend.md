@@ -78,7 +78,7 @@ never sees the palm, the person's name (unless they choose to share it), their b
 money, and nobody can search for anyone by palm. Test mode comes first; live mode after review.
 
 - **Ideas to show:** a ticket that only works in its owner's hand, a sign-up that knows a real
-  person is there right now, a gym pass nobody can borrow.
+  person is behind it, a gym pass nobody can borrow.
 - **Line:** "Know it's really them." Always with "coming soon".
 - **Careful:** never "verified identity", "KYC", "one person, one account" or any uniqueness
   claim for ZendID. Pricing for apps using ZendID isn't set. **Ziro**, paying at shops with your

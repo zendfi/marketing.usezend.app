@@ -140,13 +140,14 @@ itself. If you set up ZendID before 8 December, the app asks you to "Scan your p
 first.
 
 **Do you store a photo of my palm?**
-No. Your palm is read, never kept. When you set up, a few pictures of each palm go, locked, to
-Zend's secure matching system, which reads them once and deletes them. Pictures of your palm are
+No. Your palm is read, never kept. When you set up, and each time you pay, a few pictures of
+your palm go, locked, to Zend's sealed matching system, which reads them once and deletes them. Pictures of your palm are
 only read on your phone or inside Zend's sealed matching system, and never kept.
 
 **Couldn't someone use a photo of my hand?**
-Your palm is checked live, when you hold it up. It never pays on its own: you also enter your
-ZendID PIN, at the till or on your phone, and three wrong PINs pause ZendID.
+Your palm never pays on its own. You also enter your ZendID PIN, at the till or on your phone,
+and three wrong PINs pause ZendID. *Don't say the palm is "checked live": there's no live-hand
+check yet.*
 
 **What if someone looks like me?**
 A palm alone never pays; your ZendID PIN has to say yes too. You set the most per payment

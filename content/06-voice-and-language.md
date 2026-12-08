@@ -75,7 +75,7 @@ KYC.
 | ID verification claim (ZendID, COMING) | "your ID was checked, sharing only what you choose" |
 | biometric template (ZendID, Ziro) | your palm details; "read, never kept" |
 | enclave (ZendID, Ziro) | Zend's sealed matching system |
-| liveness detection (ZendID, Ziro) | "your palm, checked live", "it's really you, right now" |
+| liveness detection (ZendID, Ziro) | Not offered yet. Leave it out; the PIN is the protection. |
 | PIN (ZendID, Ziro) | ZendID PIN |
 | beta, pilot, rolling out (Ziro, paying from your own phone) | "in early access", "at shops that take Ziro" |
 | rate limit, lockout (ZendID) | "three wrong PINs and it pauses" |
@@ -91,13 +91,14 @@ decks. Outside the truth page, this list is the only place in the handbook they 
 | "Your @name, proven by your palm", or any idea of giving an app your @name for your palm to confirm | @names aren't part of ZendID or Ziro. An @name is public, so anyone could aim checks at one person. | "Leave the cards at home." "Your palm finds you. Your PIN says yes." |
 | "Type your @name at the till" | Same reason. | "Hold up either palm." |
 | "Show both palms" to pay | Either palm works. | "Hold up your palm", "either palm" |
-| "The screen flashes colour", "a flash of colour only a real hand can answer" | There's no flash. | "Your palm, checked live." |
+| "The screen flashes colour", "a flash of colour only a real hand can answer" | There's no flash. | "Your palm finds you. Your PIN says yes." |
 | "The till has to use its front camera" | Any camera works. | "Any phone is a till." |
 | "One person, one account", "counted once", "unique person" | Not offered. Don't promise it, even as "later". | Leave it out. |
 | "Ziro PIN" | It's the ZendID PIN. | "ZendID PIN" |
 | "Palm pay" as the product name | The product is ZendID; Ziro is paying at shops. | "ZendID", "Ziro", "pay with your palm" |
 | "1 in 100,000", or any accuracy number | Not published from a real test. | Leave it out. |
 | "Photos of your palm never leave your phone" | A few pictures of each palm go, locked, to Zend's sealed matching system, which reads them once and deletes them. | "Your palm is read, never kept." Long form: "Pictures of your palm are only read on your phone or inside Zend's sealed matching system, and never kept." |
+| "Your palm is checked live", "It's really you, right now" | There's no live-hand check at the till or on your own phone yet. The ZendID PIN is what stops a copy of a palm. | "A palm alone never pays." "Your palm finds you. Your PIN says yes." |
 | "No PIN" as something you can do today | Every payment, at the till and on your own phone, asks for the ZendID PIN for now. No PIN for small amounts on your own phone is COMING. | "Either palm. Your PIN. Paid." |
 | A Ziro fee percentage | The rate lives on the Ziro merchant page. | "One small Ziro fee a payment, nothing monthly." |
 | "Ziro is coming soon" | Ziro is in early access. | "In early access, at shops that take Ziro." |
