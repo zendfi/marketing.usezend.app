@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from "react";
 
-const STATUSES = ["live", "rolling-out", "coming", "vision"] as const;
+const STATUSES = ["live", "early-access", "rolling-out", "coming", "vision"] as const;
 const LABEL: Record<(typeof STATUSES)[number], string> = {
   live: "Live",
+  "early-access": "Early access",
   "rolling-out": "Rolling out",
   coming: "Coming",
   vision: "Vision",
@@ -59,7 +60,7 @@ export function DocEnhancer({ hasStatus }: { hasStatus: boolean }) {
             b.type = "button";
             b.className = "copy copy-inline";
             b.textContent = "Copy";
-            b.addEventListener("click", () => copy((li.firstChild?.textContent ?? li.innerText).replace(/^\((ZendID|Ziro), (COMING|LIVE)\)\s*/, "").trim(), b));
+            b.addEventListener("click", () => copy((li.firstChild?.textContent ?? li.innerText).replace(/^\((ZendID|Ziro), (COMING|LIVE|EARLY ACCESS)\)\s*/, "").trim(), b));
             li.appendChild(b);
           });
         }

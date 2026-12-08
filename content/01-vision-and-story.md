@@ -33,7 +33,8 @@ chats. Every one of them makes the network more useful for everyone else.
 Not a card, not a phone, not a document. Online, anyone can claim to be anyone. **ZendID** is
 your identity on Zend, set up once: it lets you pay with your palm and show you're a real person,
 without handing over who you are. **Ziro** puts it to work at the counter: hold up either palm,
-enter your ZendID PIN, and it's paid. Where it goes is bigger still (see "Where we're going").
+enter your ZendID PIN, and it's paid, or scan the till's code and pay from your own phone with one
+palm (both in early access). Where it goes is bigger still (see "Where we're going").
 
 ## Why Zend isn't "another fintech app"
 
@@ -54,29 +55,29 @@ The short version: **a payments app is a product. Zend is a network.**
 ## The layers of the network
 
 Every story, page and pitch should map to one of these. The first three are LIVE. The fourth has
-started (ZendID and Ziro at shops) and is where we're heading.
+started (ZendID, and Ziro at shops in early access) and is where we're heading.
 
 | Layer | What it means | Today |
 |---|---|---|
 | **People** | Everyone has an @name. One Zend identity that apps recognise. | LIVE: @names, Sign in with Zend for apps, the same person across every app. |
 | **Money** | Send, ask, money links, splits, prizes, pay-to-read. Shown in each person's currency. | LIVE: send, ask links, money links, QR. Apps add splits, prizes and draws. |
 | **Reach** | Money and apps show up where people already are: chats, the feed, links that open anywhere. | LIVE: chats, the feed, money links, app cards in chats. |
-| **You** | Showing it's really you, anywhere, with nothing to carry. | LIVE: ZendID set-up and the "real person" check; Ziro, paying at shops with your palm and your ZendID PIN (rolling out). COMING: one palm on your own phone, "Continue with ZendID" for apps, the ID-checked claim. VISION: ZendID wherever you choose. |
+| **You** | Showing it's really you, anywhere, with nothing to carry. | LIVE: ZendID set-up and the "real person" check. EARLY ACCESS: Ziro, paying at the till with your palm and your ZendID PIN, and paying a shop from your own phone (scan the till's code, one palm, then your ZendID PIN for now). COMING: no PIN for small amounts on your own phone, "Continue with ZendID" for apps, the ID-checked claim. VISION: ZendID wherever you choose. |
 
 ## Where we're going
 
 Three horizons. Never attach dates unless product gives them.
 
-**Now (LIVE).** A social money app on the web that sends to a name, a link, an email or a paper
+**Now (LIVE and EARLY ACCESS).** A social money app on the web that sends to a name, a link, an email or a paper
 code, in your own currency, free between people. Chats, groups and a private-by-default feed.
 A builder platform for apps, websites, automated accounts and devices. **ZendID**, set up once
-in the app, and **Ziro**: hold up either palm at a shop, enter your ZendID PIN, and it's paid
-(rolling out).
+in the app. In early access, **Ziro**: hold up either palm at a shop, enter your ZendID PIN, and
+it's paid; or scan the till's code and pay from your own phone with one palm and your ZendID PIN.
 
 **Next (ROLLING OUT and COMING).** Group money and savings goals, sending to someone nearby
 without typing anything, paying offline, the phone apps in the stores, and more of **ZendID**:
-one palm on your own phone to pay a shop's code or confirm it's you in another app, "Continue with
-ZendID" for apps, and "your ID was checked", sharing only what you choose (all COMING).
+no PIN for small amounts on your own phone, "Continue with ZendID" so apps can check it's you, and
+"your ID was checked", sharing only what you choose (all COMING).
 
 **Later (VISION).** ZendID wherever you choose: a sign-up, a ticket, a gym door, a counter. You
 hold up your palm, they learn "it's really you", and nothing more. Paying with your palm should

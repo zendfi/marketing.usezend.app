@@ -15,7 +15,7 @@ currency, apps and devices can use it too"), not with what it isn't.
 > that stop at a border or a bank, Zend works in chats, links, email and paper codes, shows money in
 > each person's own currency, and is open for anyone to build on: apps, websites, agents and
 > hardware. With ZendID, it's heading towards an internet that knows it's really you, without
-> anyone handing over who they are, starting with paying at shops by palm (Ziro).
+> anyone handing over who they are, starting with paying at shops by palm (Ziro, in early access).
 
 ## The lines
 
@@ -26,12 +26,15 @@ currency, apps and devices can use it too"), not with what it isn't.
 | Support line | **Money, as easy as a text.** | LIVE (film) |
 | Sign-off | **Go make someone's day.** | LIVE |
 | Builders | **Build on the money network for the internet.** | LIVE (developer docs) |
-| ZendID (main headline) | **Leave the cards at home.** | LIVE (Ziro, rolling out) |
-| ZendID, the second line | **Your palm finds you. Your PIN says yes.** | LIVE (at shops) |
+| ZendID (main headline) | **Leave the cards at home.** | EARLY ACCESS (at shops that take Ziro) |
+| ZendID, the second line | **Your palm finds you. Your PIN says yes.** | EARLY ACCESS (at the till and on your own phone) |
 | ZendID, the why | **The internet, with people in it.** | LIVE (real-person check) |
 | ZendID, for apps | **A ticket knows who's holding it. ZendID knows it's really you.** | COMING |
-| Ziro (ZendID at the counter) | **Pay with your palm.** | LIVE, rolling out |
-| Ziro sign-off | **The future of paying is in your hands.** | LIVE, rolling out |
+| Ziro (ZendID at the counter) | **Pay with your palm.** | EARLY ACCESS |
+| Ziro, the flow | **Either palm. Your PIN. Paid.** | EARLY ACCESS |
+| Ziro, both ways to pay | **At the till, hold up your palm. Or scan the till's code and use your palm on your phone.** | EARLY ACCESS |
+| Paying from your own phone | **Pay from your phone with one palm.** | EARLY ACCESS |
+| Ziro sign-off | **The future of paying is in your hands.** | EARLY ACCESS |
 
 Recommendation: keep **Cash that works anywhere** as the one consumer tagline. The draft builder
 guide suggests "Money for the internet" for everyone; the live site and film already use the
@@ -65,7 +68,7 @@ Never use a pillar without proof.
 | **Anywhere** | Borders are for maps. Send to a name; it shows up in their currency. | Your users are already everywhere. So is their money. | Amounts shown in the local currency of about 190 countries. Sends to @names and emails. Cash out to banks in Nigeria, the US, the UK and the euro area. |
 | **Social** | Every payment is a moment. React, reply, laugh about it later. | Your app lives in the chats and feed people already open every day. | Payments in chats, a feed with reactions and comments, private by default. App cards in chats. |
 | **Free and simple** | Free between people. Sign in with Google. | You never build a sign-up screen or a payment screen. | No fee between people. Google sign-in, no long code to write down. Zend draws every money screen for apps. |
-| **Real people** | A check mark means a real person, not an automated account. With ZendID, pay with your palm and show it's really you. | Know a real person is behind each user: apps see a yes or no, nothing more. | The real-person check and ZendID set-up are live; apps can read whether someone passed the check. Ziro is LIVE, rolling out. "Continue with ZendID" is COMING: never use it as proof. |
+| **Real people** | A check mark means a real person, not an automated account. With ZendID, pay with your palm and show it's really you. | Know a real person is behind each user: apps see a yes or no, nothing more. | The real-person check and ZendID set-up are live; apps can read whether someone passed the check. Ziro (at the till and from your own phone) is in EARLY ACCESS. "Continue with ZendID" is COMING. Never use it as proof. |
 | **Yours** | Your money moves only when you say so. | Money only moves when its owner confirms. You never hold your users' money. | Every send is confirmed by the owner. Apps and automated accounts work within limits the person sets. |
 | **Built on** | Games and tools built on Zend can ask, pay and run fair draws. | Build inside Zend, on any website, as an agent or in hardware. | ZApps SDK, Pay with Zend for websites, automated accounts, devices. Free, MIT-licensed SDKs and public docs. |
 
@@ -78,17 +81,18 @@ Never use a pillar without proof.
 | Friends and groups | Every payment is a moment. | The rent split, the wedding gift, the thank-you that came with a 🍲. |
 | People not on Zend yet | It works even if they aren't on Zend. | Send a link or an email. They sign in with Google and it's theirs. |
 | Sellers (today) | Get paid with a link, a QR or a name. | Ask links can be paid from Zend or by Nigerian bank transfer. |
-| Shops (Ziro, LIVE, rolling out) | Your phone is the till. | Customers hold up a palm and enter their ZendID PIN. Money lands in your Zend. |
-| Everyone (ZendID) | Leave the cards at home. | Set it up once. Hold up either palm at the shop, enter your ZendID PIN, and it's paid. |
+| Shops (Ziro, EARLY ACCESS) | Your phone is the till. | Customers hold up a palm and enter their ZendID PIN, or scan your till's code and pay from their own phone. Money lands in your Zend. |
+| Everyone (ZendID) | Leave the cards at home. | Set it up once. At shops that take Ziro, hold up either palm and enter your ZendID PIN, or scan the till's code and use your palm on your phone. |
 | Developers | Build on the money network for the internet. | People, money and reach, included. You build the fun part. |
 | AI and agent builders | Give your agent a way to pay, with limits people set. | Automated accounts are marked as automated and stay inside the owner's limits. |
 | Hardware makers | Put a price on anything with a power switch. | A washing machine, a gym door, a pop-up stall: devices ask, people pay, the owner gets paid. |
 | Partners and press | Zend is a money network where every person has an @name and anyone can build apps that move money. | It works across borders and shows money in each person's own currency. |
-| Investors | The internet has a network for messages, photos and video. Zend is the network for money between people, and it earns when others build on it. | ZendID has started: set up once, it lets people pay at shops with their palm (Ziro) and show they're a real person. Next, the same check on your own phone and in other apps (COMING). |
+| Investors | The internet has a network for messages, photos and video. Zend is the network for money between people, and it earns when others build on it. | ZendID has started: set up once, it lets people show they're a real person and, in early access, pay at shops with their palm (Ziro), at the till or from their own phone. Next, the same check in other apps (COMING). |
 
 ## Proof points
 
-Only LIVE facts. Use these in decks, pitches and press releases.
+Only LIVE facts, plus EARLY ACCESS ones said as early access. Use these in decks, pitches and
+press releases.
 
 1. **Pay anyone you can reach.** By @name, email, money link, ask link, QR or paper code.
 2. **Shown in your own currency.** About 190 countries map to a local currency. You can change it.
@@ -102,8 +106,9 @@ Only LIVE facts. Use these in decks, pitches and press releases.
 9. **Four ways to build.** Inside Zend, on any website, as an automated account, or in hardware.
 10. **Real people, checked.** A short live selfie check marks real people, and apps can see
     whether someone passed it, without learning anything else.
-11. **Pay with your palm at shops.** Set up ZendID once in the app. At shops that take Ziro, hold
-    up either palm and enter your ZendID PIN. (Rolling out: don't name shops without sign-off.)
+11. **Pay with your palm at shops (EARLY ACCESS).** Set up ZendID once in the app. At shops that
+    take Ziro, hold up either palm and enter your ZendID PIN, or scan the till's code and pay from
+    your own phone with one palm and your ZendID PIN. (Don't name shops without sign-off.)
 
 ## What "open" means
 

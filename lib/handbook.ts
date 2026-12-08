@@ -22,7 +22,7 @@ export type Rendered = { html: string; headings: Heading[]; hasStatus: boolean }
 
 export type SearchEntry = { slug: string; chapter: string; number: string; heading: string; id: string; text: string };
 
-const STATUS = ["ROLLING OUT", "LIVE", "COMING", "VISION"] as const;
+const STATUS = ["EARLY ACCESS", "ROLLING OUT", "LIVE", "COMING", "VISION"] as const;
 
 function read(file: string): string {
   return readFileSync(join(DOCS_DIR, file), "utf8");

@@ -82,7 +82,8 @@ money, and nobody can search for anyone by palm. Test mode comes first; live mod
 - **Line:** "Know it's really them." Always with "coming soon".
 - **Careful:** never "verified identity", "KYC", "one person, one account" or any uniqueness
   claim for ZendID. Pricing for apps using ZendID isn't set. **Ziro**, paying at shops with your
-  palm, is ZendID's LIVE use today (rolling out). Rules in `04-zendid.md`.
+  palm (at the till, or from your own phone by scanning the till's code), is ZendID's use today,
+  in early access. Rules in `04-zendid.md`.
 
 ## Tools around the platform
 

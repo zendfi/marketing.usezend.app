@@ -11,7 +11,7 @@ never loud.
 | Plain. Short sentences, everyday words. | Technical. No jargon, no acronyms. |
 | Confident and a little dry. "We haven't checked. We're confident." | Hype. No "revolutionary", "game-changing", "disrupting". |
 | Global. Every city is home. | National. No "for Nigerians", no "Africa's…". |
-| Honest about what's next. "Coming soon." | Overpromising. No dates we can't keep. |
+| Honest about what's next. "In early access." "Coming soon." | Overpromising. No dates we can't keep. |
 
 ### Lines that show the voice
 
@@ -27,9 +27,13 @@ From the live site and film. Use them as a tuning fork.
 - "Go make someone's day."
 - (ZendID) "Leave the cards at home."
 - (ZendID) "Your palm finds you. Your PIN says yes."
+- (ZendID) "Your palm is read, never kept."
 - (ZendID) "Show it's really you, without giving yourself away."
 - (ZendID) "The internet, with people in it."
 - (Ziro) "With Ziro you reach for nothing. Your hand is already there."
+- (Ziro, early access) "Either palm. Your PIN. Paid."
+- (Ziro, early access) "At the till, hold up your palm. Or scan the till's code and use your palm on your phone."
+- (Ziro, early access) "Pay from your phone with one palm."
 
 ### Writing habits
 
@@ -73,12 +77,13 @@ KYC.
 | enclave (ZendID, Ziro) | Zend's sealed matching system |
 | liveness detection (ZendID, Ziro) | "your palm, checked live", "it's really you, right now" |
 | PIN (ZendID, Ziro) | ZendID PIN |
+| beta, pilot, rolling out (Ziro, paying from your own phone) | "in early access", "at shops that take Ziro" |
 | rate limit, lockout (ZendID) | "three wrong PINs and it pauses" |
 | deduplication, sybil resistance, uniqueness | Leave it out. Not offered, not even as "later". |
 
 ### Retired ZendID and Ziro phrases
 
-Retired on 6 December 2026 (from `zendid-truth-2026-12.md`). Never use them again, in public or in
+Retired on 6 December 2026, with additions on 8 December 2026 (from `zendid-truth-2026-12.md`). Never use them again, in public or in
 decks. Outside the truth page, this list is the only place in the handbook they should appear.
 
 | Retired | Why | Say instead |
@@ -92,7 +97,10 @@ decks. Outside the truth page, this list is the only place in the handbook they 
 | "Ziro PIN" | It's the ZendID PIN. | "ZendID PIN" |
 | "Palm pay" as the product name | The product is ZendID; Ziro is paying at shops. | "ZendID", "Ziro", "pay with your palm" |
 | "1 in 100,000", or any accuracy number | Not published from a real test. | Leave it out. |
-| "Photos of your palm never leave your phone" | It's changing. | "Pictures of your palm are only read on your phone or inside Zend's sealed matching system, and never kept." |
+| "Photos of your palm never leave your phone" | A few pictures of each palm go, locked, to Zend's sealed matching system, which reads them once and deletes them. | "Your palm is read, never kept." Long form: "Pictures of your palm are only read on your phone or inside Zend's sealed matching system, and never kept." |
+| "No PIN" as something you can do today | Every payment, at the till and on your own phone, asks for the ZendID PIN for now. No PIN for small amounts on your own phone is COMING. | "Either palm. Your PIN. Paid." |
+| A Ziro fee percentage | The rate lives on the Ziro merchant page. | "One small Ziro fee a payment, nothing monthly." |
+| "Ziro is coming soon" | Ziro is in early access. | "In early access, at shops that take Ziro." |
 
 ## Money in copy
 

@@ -17,6 +17,7 @@
   --positive: #12a150;
 
   --live: #12a150;
+  --early: #0e8a86;
   --rolling: #c27a00;
   --coming: #2f6fd6;
   --vision: #7b4fd6;
@@ -1248,6 +1249,9 @@ blockquote:hover .copy,
   100% {
     box-shadow: 0 0 0 6px transparent;
   }
+}
+.status-early-access {
+  --c: var(--early);
 }
 .status-rolling-out {
   --c: var(--rolling);

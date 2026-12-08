@@ -48,7 +48,7 @@ const TOOLS = [
     name: "read_chapter",
     title: "Read a handbook chapter",
     description:
-      "Read one chapter of the handbook in full, as Markdown. Accepts a number (\"03\"), a slug (\"product-truth\") or \"readme\" for the start page. Chapter 03 (product-truth) is the claims register: what's LIVE, ROLLING OUT, COMING or VISION, and what must never be said.",
+      "Read one chapter of the handbook in full, as Markdown. Accepts a number (\"03\"), a slug (\"product-truth\") or \"readme\" for the start page. Chapter 03 (product-truth) is the claims register: what's LIVE, EARLY ACCESS, ROLLING OUT, COMING or VISION, and what must never be said.",
     inputSchema: {
       type: "object",
       properties: { chapter: { type: "string", description: "Number, slug or \"readme\". See list_chapters." } },

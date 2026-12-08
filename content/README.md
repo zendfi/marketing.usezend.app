@@ -1,7 +1,7 @@
 # Zend marketing handbook
 
 Everything the marketing team needs to tell Zend's story: what we believe, what we've built, how
-we talk, how we look, and what we can and can't claim. Accurate as of **1 December 2026**. When
+we talk, how we look, and what we can and can't claim. Accurate as of **8 December 2026**. When
 the product changes, update `03-product-truth.md` first; everything else points to it.
 
 ## Zend in one breath
@@ -12,7 +12,8 @@ own currency, wherever they live. And Zend isn't only an app. Anyone can build o
 live inside your chats, websites that take payments, automated accounts that pay within your
 limits, and devices like a gym door or a washing machine. And there's **ZendID**: your identity on Zend, set
 up once, so you can pay with your palm and show you're a real person without handing over who you
-are. At shops it's **Ziro**: hold up either palm, enter your ZendID PIN, and it's paid.
+are. At shops it's **Ziro** (in early access): hold up either palm, enter your ZendID PIN, and
+it's paid. Or scan the till's code and pay from your own phone with one palm.
 
 ## Read in this order
 
@@ -31,11 +32,12 @@ are. At shops it's **Ziro**: hold up either palm, enter your ZendID PIN, and it'
 
 ## Status labels
 
-Every feature and claim in these docs carries one of four labels. Use them in briefs and reviews.
+Every feature and claim in these docs carries one of five labels. Use them in briefs and reviews.
 
 | Label | Meaning | How to talk about it |
 |---|---|---|
 | **LIVE** | People can use it today. | Say it plainly. |
+| **EARLY ACCESS** | People can use it today, but not everywhere and not everyone yet. | Say it's in early access, and where it works ("at shops that take Ziro"). Never "coming soon". No shop, campus or city names without product sign-off. |
 | **ROLLING OUT** | Built, but switched off for launch or on for some people only. | Don't promise it. Mention only with product sign-off. |
 | **COMING** | Designed and partly built. Not usable yet. | "Coming soon" with approval. No dates unless product gives one. |
 | **VISION** | Where we're going. Little or no code yet. | Tell it as direction, never as a feature. Follow the guardrails in the relevant doc. |
@@ -43,15 +45,17 @@ Every feature and claim in these docs carries one of four labels. Use them in br
 ## Five rules that matter most
 
 1. **Check every claim against `03-product-truth.md`.** If it isn't there as LIVE, it isn't live.
+   EARLY ACCESS is usable today, so say "in early access", never just "live".
 2. **No crypto words in anything the public reads.** Not Sui, blockchain, crypto, token, wallet,
    gas, transaction or any of the others in `06-voice-and-language.md`.
 3. **No home country.** Zend works anywhere. Show amounts in the reader's or the scene's own
    currency, and spread examples across the world. Lagos is one stop, not the centre.
 4. **Never "instant", never invented numbers.** Say "in seconds". We publish no user or volume
    figures yet.
-5. **ZendID and Ziro go through founder and legal sign-off.** Setting up ZendID and paying at
-   shops with Ziro are LIVE (Ziro is rolling out); your own phone, apps and the ID check are
-   COMING. Palm data is sensitive personal data, and uniqueness isn't offered. See `04-zendid.md`.
+5. **ZendID and Ziro go through founder and legal sign-off.** Setting up ZendID is LIVE. Ziro at
+   the till and paying a shop from your own phone are in EARLY ACCESS, and both ask for the ZendID
+   PIN. No PIN for small amounts, apps and the ID check are COMING. Palm data is sensitive
+   personal data, and uniqueness isn't offered. See `04-zendid.md` and `zendid-truth-2026-12.md`.
 
 ## Sources
 

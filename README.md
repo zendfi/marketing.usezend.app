@@ -15,7 +15,7 @@ copy. So after editing the handbook: run `npm run sync` (or any build), commit `
 - Chapter order and slugs come from the file names (`03-product-truth.md` → `/product-truth/`).
 - Chapter descriptions come from the table in `docs/marketing/README.md`.
 - The home page reuses `README.md`'s "Zend in one breath", "Five rules" and "Status labels".
-- **LIVE**, **ROLLING OUT**, **COMING** and **VISION** in bold or in a table cell become coloured
+- **LIVE**, **EARLY ACCESS**, **ROLLING OUT**, **COMING** and **VISION** in bold or in a table cell become coloured
   labels, and pages with them get a status filter.
 - Quotes (`> …`) become paper notes with a Copy button; so do the copy bank's headlines and posts.
 - Hex codes in backticks (`` `#FF4D1A` ``) become click-to-copy swatches.

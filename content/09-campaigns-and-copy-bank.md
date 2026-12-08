@@ -13,7 +13,7 @@ Every post, ad or story belongs to one pillar. Aim for a mix across a month.
 | **Moments** | The human side of money | The birthday dinner, the rent split, the food parcel |
 | **Works in…** | Money in places money doesn't usually go | A link, an inbox, a scrap of paper, a game, the Moon |
 | **Built on Zend** | Apps, agents and devices on the network | A game nobody can rig, a washing machine that charges itself |
-| **The future** | Where it's heading | ZendID and Ziro: pay at shops with your palm (LIVE, rolling out); your own phone and other apps (COMING) |
+| **The future** | Where it's heading | ZendID and Ziro: pay at shops with your palm, at the till or from your own phone (EARLY ACCESS); no PIN for small amounts and other apps (COMING) |
 
 ## Campaign ideas
 
@@ -46,21 +46,28 @@ demo), Owambe Rooms and Accident as showcases, and the four ways to build.
 - **Formats:** launch post, short demo videos, a "built in ten minutes" challenge.
 - **Close:** "Build on the money network for the internet."
 
-### 6. "Leave the cards at home." (LIVE at shops that take Ziro, founder sign-off)
+### 6. "Leave the cards at home." (EARLY ACCESS at shops that take Ziro, founder sign-off)
 ZendID leads; Ziro is how you use it at shops. Open on a pocket being emptied: cards, cash, phone,
 left on a table by the door. Cut to the counter: an amount, a hand held up, the till greeting her
 by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal lands on the receipt. End: "Leave the cards at home."
 - **Lines:** "Your palm finds you. Your PIN says yes." "Set it up once." "Show it's really you,
   without giving yourself away." "The internet, with people in it." "Built for every hand, or not
   at all."
-- **The Ziro cut (for shops):** the hand, the PIN pad, Paid. "Pay with your palm." "No phone, no
-  card, no cash." "Your phone is the till." "Ziro is ZendID at the counter."
+- **The Ziro cut (for shops):** the hand, the PIN pad, Paid. "Pay with your palm." "Either palm.
+  Your PIN. Paid." "No phone, no card, no cash." "Your phone is the till." "Ziro is ZendID at the
+  counter."
+- **The own-phone cut (EARLY ACCESS):** the till shows its code, "Or pay from your phone: scan
+  this with Zend". A customer scans it, sees the shop and the amount, taps "Pay with your palm",
+  holds one palm to her phone, enters her ZendID PIN, and the till turns to Paid by itself. "At the
+  till, hold up your palm. Or scan the till's code and use your palm on your phone." "Pay from your
+  phone with one palm."
 - **The coming-soon cut:** the sealed objects (a concert ticket, a gym pass, an app's "Continue
   with ZendID" card), labelled "coming soon". "A ticket knows who's holding it. ZendID knows it's
   really you."
-- **Always:** "at shops that take Ziro" while it's rolling out.
+- **Always:** "in early access" and "at shops that take Ziro". Never "coming soon" for Ziro or
+  for paying from your own phone.
 - **Never:** dates, campus, shop or partner names, the retired lines in `06-voice-and-language.md`,
-  "no PIN" at shops, uniqueness in any form, "your palm is your ID", "free for people"
+  "no PIN" as live (at the till or on your phone), a Ziro fee percentage, uniqueness in any form, "your palm is your ID", "free for people"
   (unconfirmed). Never run next to palm-study recruitment.
 
 ## Copy bank
@@ -80,14 +87,17 @@ by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal l
 - Build on the money network for the internet.
 - Put a price on anything with a power switch.
 - Go make someone's day.
-- (ZendID, LIVE) Leave the cards at home.
-- (ZendID, LIVE) Your palm finds you. Your PIN says yes.
+- (ZendID, EARLY ACCESS) Leave the cards at home.
+- (ZendID, EARLY ACCESS) Your palm finds you. Your PIN says yes.
+- (ZendID, LIVE) Your palm is read, never kept.
 - (ZendID, LIVE) The internet, with people in it.
 - (ZendID, LIVE) Show it's really you, without giving yourself away.
 - (ZendID, COMING) A ticket knows who's holding it. ZendID knows it's really you.
-- (Ziro, LIVE) Pay with your palm.
-- (Ziro, LIVE) Either palm. Your PIN. Paid.
-- (Ziro, LIVE) The future of paying is in your hands.
+- (Ziro, EARLY ACCESS) Pay with your palm.
+- (Ziro, EARLY ACCESS) Either palm. Your PIN. Paid.
+- (Ziro, EARLY ACCESS) At the till, hold up your palm. Or scan the till's code and use your palm on your phone.
+- (Ziro, EARLY ACCESS) Pay from your phone with one palm.
+- (Ziro, EARLY ACCESS) The future of paying is in your hands.
 
 ### Short posts
 
@@ -107,13 +117,16 @@ by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal l
 > Builders: sign-in, payments and a place in people's chats, included. Build the fun part.
 > developers.usezend.app
 
-> (ZendID, LIVE) Set up ZendID once. At the shop, hold up either palm and enter your PIN. Leave
-> the cards at home.
+> (ZendID, EARLY ACCESS) Set up ZendID once. At the shop, hold up either palm and enter your PIN.
+> Leave the cards at home.
 
 > (ZendID, COMING) Bots take the tickets and the sign-ups. Soon, apps can ask ZendID if it's
 > really you, and get a yes. Never your palm, your balance or your money.
 
-> (Ziro, LIVE) No phone. No card. No cash. Just your hand, at shops that take Ziro.
+> (Ziro, EARLY ACCESS) No phone. No card. No cash. Just your hand, at shops that take Ziro.
+
+> (Ziro, EARLY ACCESS) See a code on the till? Scan it with Zend, hold one palm to your phone,
+> enter your ZendID PIN. Paid.
 
 ### Boilerplate
 
@@ -134,7 +147,7 @@ by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal l
 > and sending between people is free. Zend is also open for anyone to build on. Developers create
 > apps that live inside Zend's chats and feed, take payments on any website, run automated accounts
 > that pay within limits people set, and connect devices that ask to be paid. And with ZendID,
-> set up once, people pay at shops with their palm (Ziro).
+> set up once, people pay at shops with their palm (Ziro, in early access).
 
 ### Calls to action
 
@@ -151,7 +164,7 @@ by first name, four taps on the PIN pad, "Paid · Thanks, Léa". The palm seal l
 | Step | Who | Checks |
 |---|---|---|
 | 1. Draft | Marketing | Pillar, audience, one idea. |
-| 2. Claims check | Marketing | Every claim is LIVE in `03-product-truth.md`, or labelled and approved. |
+| 2. Claims check | Marketing | Every claim is LIVE in `03-product-truth.md`, said as "early access" if it's EARLY ACCESS, or labelled and approved. |
 | 3. Word check | Marketing | No banned words; amounts in the scene's currency; no hand-typed "instant". |
-| 4. Product sign-off | Product | Anything ROLLING OUT or COMING; any number. |
+| 4. Product sign-off | Product | Anything EARLY ACCESS, ROLLING OUT or COMING; any number; any shop, campus or city name for Ziro. |
 | 5. Founder and legal sign-off | Founder, counsel | ZendID, Ziro, anything about palms or identity, fees and money-safety claims, giveaways, anything for press. |
